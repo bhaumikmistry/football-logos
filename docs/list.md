@@ -1,656 +1,734 @@
-# Football Logos Reference Table
+# Every crest, one link each
 
-Direct access to team logos via raw GitHub URLs. Use these links to embed logos without downloading.
+696 clubs across the leagues and seasons in this repository, each
+with a direct raw URL. No league folder to guess at, no season to pick, no
+directory listing to walk: take the name, lowercase it, swap spaces for
+underscores, and you have the URL.
 
-| Team Name | Tags | Direct Link |
-|-----------|------|-------------|
-| 1. fc köln | 1. | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/1._fc_köln.png |
-| 1.fc heidenheim 1846 | 1.fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/1.fc_heidenheim_1846.png |
-| 1.fc köln | 1.fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/1.fc_köln.png |
-| 1.fc slovacko | 1.fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/1.fc_slovacko.png |
-| 1.fc union berlin | 1.fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/1.fc_union_berlin.png |
-| 1.fsv mainz 05 | 1.fsv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/1.fsv_mainz_05.png |
-| Aalborg bk | aalborg | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aalborg_bk.png |
-| Aarhus gf | aarhus | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aarhus_gf.png |
-| Aberdeen fc | aberdeen | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aberdeen_fc.png |
-| Ac ajaccio | ac | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ac_ajaccio.png |
-| Ac horsens | ac | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ac_horsens.png |
-| Ac milan | ac | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ac_milan.png |
-| Ac monza | ac | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ac_monza.png |
-| Ac sparta prague | ac | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ac_sparta_prague.png |
-| Acf fiorentina | acf | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/acf_fiorentina.png |
-| Acsc fc arges | acsc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/acsc_fc_arges.png |
-| Acsm politehnica iasi | acsm | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/acsm_politehnica_iasi.png |
-| Adana demirspor | adana | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/adana_demirspor.png |
-| Ae kifisias | ae | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ae_kifisias.png |
-| Ae larisa | ae | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ae_larisa.png |
-| Aek athens | aek | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aek_athens.png |
-| Afc bournemouth | afc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/afc_bournemouth.png |
-| Afc unirea 04 slobozia | afc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/afc_unirea_04_slobozia.png |
-| Afk csikszereda miercurea ciuc | afk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/afk_csikszereda_miercurea_ciuc.png |
-| Aik | aik | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aik.png |
-| Aik solna | aik | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aik_solna.png |
-| Aj auxerre | aj | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aj_auxerre.png |
-| Ajax | ajax | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ajax.png |
-| Ajax amsterdam | ajax | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ajax_amsterdam.png |
-| Akhmat grozny | akhmat | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/akhmat_grozny.png |
-| Akron togliatti | akron | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/akron_togliatti.png |
-| Alanyaspor | alanyaspor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/alanyaspor.png |
-| Alavés | alavés | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/alavés.png |
-| Almere city fc | almere | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/almere_city_fc.png |
-| Altay sk | altay | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/altay_sk.png |
-| Angers sco | angers | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/angers_sco.png |
-| Antalyaspor | antalyaspor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/antalyaspor.png |
-| Apo levadiakos | apo | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/apo_levadiakos.png |
-| Apollon smyrnis | apollon | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/apollon_smyrnis.png |
-| Arda kardzhali | arda | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arda_kardzhali.png |
-| Aris saloniki | aris | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aris_saloniki.png |
-| Aris thessaloniki | aris | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aris_thessaloniki.png |
-| Arka gdynia | arka | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arka_gdynia.png |
-| Arminia bielefeld | arminia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arminia_bielefeld.png |
-| Arouca | arouca | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arouca.png |
-| Arsenal | arsenal | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arsenal.png |
-| Arsenal fc | arsenal | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arsenal_fc.png |
-| Arsenal tula | arsenal | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arsenal_tula.png |
-| As monaco | as | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/as_monaco.png |
-| As roma | as | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/as_roma.png |
-| As saint-Étienne | as | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/as_saint-Étienne.png |
-| Asteras aktor | asteras | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/asteras_aktor.png |
-| Asteras tripoli | asteras | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/asteras_tripoli.png |
-| Asteras tripolis | asteras | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/asteras_tripolis.png |
-| Aston villa | aston | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aston_villa.png |
-| Atalanta bc | atalanta | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/atalanta_bc.png |
-| Athens kallithea | athens | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/athens_kallithea.png |
-| Athletic | athletic | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/athletic.png |
-| Athletic bilbao | athletic | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/athletic_bilbao.png |
-| Atlético de madrid | atlético | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/atlético_de_madrid.png |
-| Atromitos athen | atromitos | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/atromitos_athen.png |
-| Atromitos athens | atromitos | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/atromitos_athens.png |
-| Austria vienna | austria | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/austria_vienna.png |
-| Avs futebol | avs | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/avs_futebol.png |
-| Az alkmaar | az | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/az_alkmaar.png |
-| Baltika kaliningrad | baltika | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/baltika_kaliningrad.png |
-| Banik ostrava | banik | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/banik_ostrava.png |
-| Barcelona | barcelona | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/barcelona.png |
-| Basaksehir | basaksehir | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/basaksehir.png |
-| Basaksehir fk | basaksehir | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/basaksehir_fk.png |
-| Bayer 04 leverkusen | bayer | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bayer_04_leverkusen.png |
-| Bayern munich | bayern | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bayern_munich.png |
-| Beerschot v.a. | beerschot | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/beerschot_v.a..png |
-| Beerschot va | beerschot | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/beerschot_va.png |
-| Beitar jerusalem | beitar | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/beitar_jerusalem.png |
-| Belenenses sad | belenenses | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/belenenses_sad.png |
-| Benfica | benfica | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/benfica.png |
-| Beroe stara zagora | beroe | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/beroe_stara_zagora.png |
-| Besiktas | besiktas | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/besiktas.png |
-| Besiktas jk | besiktas | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/besiktas_jk.png |
-| Bk häcken | bk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bk_häcken.png |
-| Boavista fc | boavista | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/boavista_fc.png |
-| Bodrum fk | bodrum | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bodrum_fk.png |
-| Bohemians prague 1905 | bohemians | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bohemians_prague_1905.png |
-| Bologna fc 1909 | bologna | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bologna_fc_1909.png |
-| Bor. mgladbach | bor. | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bor._mgladbach.png |
-| Borussia dortmund | borussia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/borussia_dortmund.png |
-| Borussia mönchengladbach | borussia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/borussia_mönchengladbach.png |
-| Botev plovdiv | botev | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/botev_plovdiv.png |
-| Botev vratsa | botev | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/botev_vratsa.png |
-| Brentford fc | brentford | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/brentford_fc.png |
-| Brighton | brighton | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/brighton.png |
-| Brighton & hove albion | brighton | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/brighton_&_hove_albion.png |
-| Bruk-bet termalica nieciecza | bruk-bet | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bruk-bet_termalica_nieciecza.png |
-| Bryne fk | bryne | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bryne_fk.png |
-| Bröndby if | bröndby | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bröndby_if.png |
-| Bsc young boys | bsc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bsc_young_boys.png |
-| Burnley | burnley | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/burnley.png |
-| Burnley fc | burnley | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/burnley_fc.png |
-| Ca osasuna | ca | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ca_osasuna.png |
-| Cagliari calcio | cagliari | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cagliari_calcio.png |
-| Casa pia ac | casa | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/casa_pia_ac.png |
-| Caykur rizespor | caykur | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/caykur_rizespor.png |
-| Cd leganés | cd | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cd_leganés.png |
-| Cd nacional | cd | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cd_nacional.png |
-| Cd santa clara | cd | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cd_santa_clara.png |
-| Cd tondela | cd | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cd_tondela.png |
-| Celta de vigo | celta | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/celta_de_vigo.png |
-| Celtic fc | celtic | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/celtic_fc.png |
-| Cercle brugge | cercle | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cercle_brugge.png |
-| Cf estrela amadora | cf | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cf_estrela_amadora.png |
-| Cf estrela amadora sad | cf | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cf_estrela_amadora_sad.png |
-| Cfr cluj | cfr | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cfr_cluj.png |
-| Chelsea | chelsea | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/chelsea.png |
-| Chelsea fc | chelsea | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/chelsea_fc.png |
-| Cherno more varna | cherno | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cherno_more_varna.png |
-| Chornomorets odesa | chornomorets | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/chornomorets_odesa.png |
-| Chornomorets odessa | chornomorets | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/chornomorets_odessa.png |
-| Clermont foot 63 | clermont | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/clermont_foot_63.png |
-| Club brugge | club | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/club_brugge.png |
-| Club brugge kv | club | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/club_brugge_kv.png |
-| Como 1907 | como | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/como_1907.png |
-| Cracovia | cracovia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cracovia.png |
-| Coventry city | coventry | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/coventry_city.png |
-| Crystal palace | crystal | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/crystal_palace.png |
-| Cs marítimo | cs | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cs_marítimo.png |
-| Cs universitatea craiova | cs | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cs_universitatea_craiova.png |
-| Cska-sofia | cska-sofia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cska-sofia.png |
-| Cska 1948 | cska | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cska_1948.png |
-| Cska moscow | cska | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cska_moscow.png |
-| Cukaricki | cukaricki | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cukaricki.png |
-| Cádiz cf | cádiz | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cádiz_cf.png |
-| Debreceni vsc | debreceni | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/debreceni_vsc.png |
-| Degerfors if | degerfors | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/degerfors_if.png |
-| Deportivo alavés | deportivo | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/deportivo_alavés.png |
-| Desna | desna | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/desna.png |
-| Dinamo makhachkala | dinamo | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dinamo_makhachkala.png |
-| Dinamo zagreb | dinamo | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dinamo_zagreb.png |
-| Diósgyőri vtk | diósgyőri | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/diósgyőri_vtk.png |
-| Djurgårdens if | djurgårdens | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/djurgårdens_if.png |
-| Dobrudzha dobrich | dobrudzha | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dobrudzha_dobrich.png |
-| Dundee fc | dundee | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dundee_fc.png |
-| Dundee united fc | dundee | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dundee_united_fc.png |
-| Dynamo kyiv | dynamo | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dynamo_kyiv.png |
-| Dynamo moscow | dynamo | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dynamo_moscow.png |
-| E. frankfurt | e. | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/e._frankfurt.png |
-| Eintracht frankfurt | eintracht | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/eintracht_frankfurt.png |
-| Elche cf | elche | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/elche_cf.png |
-| Epicentr kamyanets-podilskyi | epicentr | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/epicentr_kamyanets-podilskyi.png |
-| Espanyol | espanyol | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/espanyol.png |
-| Estac troyes | estac | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/estac_troyes.png |
-| Estoril praia | estoril | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/estoril_praia.png |
-| Eto fc győr | eto | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/eto_fc_győr.png |
-| Everton fc | everton | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/everton_fc.png |
-| Excelsior rotterdam | excelsior | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/excelsior_rotterdam.png |
-| Eyüpspor | eyüpspor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/eyüpspor.png |
-| Fakel voronezh | fakel | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fakel_voronezh.png |
-| Falkirk fc | falkirk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/falkirk_fc.png |
-| Fatih karagümrük | fatih | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fatih_karagümrük.png |
-| Fc admira wacker mödling | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_admira_wacker_mödling.png |
-| Fc alverca | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_alverca.png |
-| Fc arouca | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_arouca.png |
-| Fc ashdod | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_ashdod.png |
-| Fc augsburg | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_augsburg.png |
-| Fc banik ostrava | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_banik_ostrava.png |
-| Fc barcelona | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_barcelona.png |
-| Fc basel | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_basel.png |
-| Fc basel 1893 | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_basel_1893.png |
-| Fc bayern  | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_bayern_.png |
-| Fc blau-weiss linz | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_blau-weiss_linz.png |
-| Fc bohemians prague 1905 | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_bohemians_prague_1905.png |
-| Fc botosani | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_botosani.png |
-| Fc buzău | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_buzău.png |
-| Fc copenhagen | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_copenhagen.png |
-| Fc dinamo 1948 | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_dinamo_1948.png |
-| Fc emmen | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_emmen.png |
-| Fc empoli | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_empoli.png |
-| Fc famalicão | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_famalicão.png |
-| Fc fredericia | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_fredericia.png |
-| Fc groningen | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_groningen.png |
-| Fc hermannstadt | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_hermannstadt.png |
-| Fc hradec kralove | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_hradec_kralove.png |
-| Fc khimki | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_khimki.png |
-| Fc krasnodar | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_krasnodar.png |
-| Fc kudrivka | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_kudrivka.png |
-| Fc lausanne-sport | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_lausanne-sport.png |
-| Fc lorient | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_lorient.png |
-| Fc lugano | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_lugano.png |
-| Fc luzern | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_luzern.png |
-| Fc metaloglobus bucharest | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_metaloglobus_bucharest.png |
-| Fc metz | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_metz.png |
-| Fc midtjylland | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_midtjylland.png |
-| Fc nantes | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_nantes.png |
-| Fc nordsjaelland | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_nordsjaelland.png |
-| Fc oleksandriya | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_oleksandriya.png |
-| Fc orenburg | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_orenburg.png |
-| Fc pari nizhniy novgorod | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_pari_nizhniy_novgorod.png |
-| Fc paços de ferreira | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_paços_de_ferreira.png |
-| Fc porto | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_porto.png |
-| Fc rapid 1923 | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_rapid_1923.png |
-| Fc rostov | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_rostov.png |
-| Fc schalke 04 | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_schalke_04.png |
-| Fc sion | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_sion.png |
-| Fc slovan liberec | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_slovan_liberec.png |
-| Fc sochi | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_sochi.png |
-| Fc st. gallen | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_st._gallen.png |
-| Fc st. gallen 1879 | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_st._gallen_1879.png |
-| Fc st. pauli | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_st._pauli.png |
-| Fc stade-lausanne-ouchy | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_stade-lausanne-ouchy.png |
-| Fc thun | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_thun.png |
-| Fc toulouse | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_toulouse.png |
-| Fc trinity zlin | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_trinity_zlin.png |
-| Fc universitatea cluj | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_universitatea_cluj.png |
-| Fc utrecht | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_utrecht.png |
-| Fc viktoria plzen | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_viktoria_plzen.png |
-| Fc vizela | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_vizela.png |
-| Fc volendam | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_volendam.png |
-| Fc winterthur | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_winterthur.png |
-| Fc zbrojovka brno | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_zbrojovka_brno.png |
-| Fc zlin | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_zlin.png |
-| Fc zürich | fc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_zürich.png |
-| Fcsb | fcsb | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fcsb.png |
-| Fcv dender eh | fcv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fcv_dender_eh.png |
-| Fcv farul constanta | fcv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fcv_farul_constanta.png |
-| Fehérvár fc | fehérvár | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fehérvár_fc.png |
-| Fenerbahce | fenerbahce | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fenerbahce.png |
-| Fenerbahce sk | fenerbahce | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fenerbahce_sk.png |
-| Ferencvárosi tc | ferencvárosi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ferencvárosi_tc.png |
-| Feyenoord | feyenoord | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/feyenoord.png |
-| Feyenoord rotterdam | feyenoord | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/feyenoord_rotterdam.png |
-| Fk bodø glimt | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_bodø_glimt.png |
-| Fk bodøglimt | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_bodøglimt.png |
-| Fk cukaricki | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_cukaricki.png |
-| Fk dukla prague | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_dukla_prague.png |
-| Fk haugesund | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_haugesund.png |
-| Fk imt belgrad | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_imt_belgrad.png |
-| Fk jablonec | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_jablonec.png |
-| Fk javor-matis ivanjica | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_javor-matis_ivanjica.png |
-| Fk jedinstvo ub | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_jedinstvo_ub.png |
-| Fk khimki | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_khimki.png |
-| Fk kolubara lazarevac | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_kolubara_lazarevac.png |
-| Fk krasnodar | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_krasnodar.png |
-| Fk mariupol | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_mariupol.png |
-| Fk minaj | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_minaj.png |
-| Fk mlada boleslav | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_mlada_boleslav.png |
-| Fk mladost lucani | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_mladost_lucani.png |
-| Fk napredak krusevac | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_napredak_krusevac.png |
-| Fk nizhny novgorod | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_nizhny_novgorod.png |
-| Fk novi pazar | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_novi_pazar.png |
-| Fk obolon kyiv | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_obolon_kyiv.png |
-| Fk oleksandriya | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_oleksandriya.png |
-| Fk orenburg | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_orenburg.png |
-| Fk pardubice | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_pardubice.png |
-| Fk partizan belgrade | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_partizan_belgrade.png |
-| Fk polissya zhytomyr | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_polissya_zhytomyr.png |
-| Fk proleter novi sad | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_proleter_novi_sad.png |
-| Fk radnicki 1923 kragujevac | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_radnicki_1923_kragujevac.png |
-| Fk radnicki nis | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_radnicki_nis.png |
-| Fk radnik surdulica | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_radnik_surdulica.png |
-| Fk rostov | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_rostov.png |
-| Fk spartak subotica | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_spartak_subotica.png |
-| Fk tekstilac odzaci | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_tekstilac_odzaci.png |
-| Fk teplice | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_teplice.png |
-| Fk tsc backa topola | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_tsc_backa_topola.png |
-| Fk vojvodina novi sad | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_vojvodina_novi_sad.png |
-| Fk vozdovac | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_vozdovac.png |
-| Fk Čukarički | fk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_Čukarički.png |
-| Fortuna sittard | fortuna | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fortuna_sittard.png |
-| Fredrikstad fk | fredrikstad | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fredrikstad_fk.png |
-| Frosinone calcio | frosinone | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/frosinone_calcio.png |
-| Fulham fc | fulham | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fulham_fc.png |
-| G. bordeaux | g. | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/g._bordeaux.png |
-| Gais | gais | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gais.png |
-| Galatasaray | galatasaray | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/galatasaray.png |
-| Galatasaray a.s. | galatasaray | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/galatasaray_a.s..png |
-| Gaziantep fk | gaziantep | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gaziantep_fk.png |
-| Gd chaves | gd | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gd_chaves.png |
-| Gd estoril praia | gd | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gd_estoril_praia.png |
-| Genclerbirligi ankara | genclerbirligi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/genclerbirligi_ankara.png |
-| Genoa cfc | genoa | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/genoa_cfc.png |
-| Getafe cf | getafe | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/getafe_cf.png |
-| Gif sundsvall | gif | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gif_sundsvall.png |
-| Gil vicente fc | gil | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gil_vicente_fc.png |
-| Giresunspor | giresunspor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/giresunspor.png |
-| Girona fc | girona | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/girona_fc.png |
-| Gks katowice | gks | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gks_katowice.png |
-| Gnk dinamo zagreb | gnk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gnk_dinamo_zagreb.png |
-| Go ahead eagles | go | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/go_ahead_eagles.png |
-| Gornik leczna | gornik | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gornik_leczna.png |
-| Granada cf | granada | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/granada_cf.png |
-| Grasshopper club zurich | grasshopper | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/grasshopper_club_zurich.png |
-| Grazer ak 1902 | grazer | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/grazer_ak_1902.png |
-| Greuther fürth | greuther | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/greuther_fürth.png |
-| Górnik zabrze | górnik | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/górnik_zabrze.png |
-| Göztepe | göztepe | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/göztepe.png |
-| Hajduk split | hajduk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hajduk_split.png |
-| Halmstads bk | halmstads | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/halmstads_bk.png |
-| Hamarkameratene | hamarkameratene | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hamarkameratene.png |
-| Hamburger sv | hamburger | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hamburger_sv.png |
-| Hammarby if | hammarby | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hammarby_if.png |
-| Hapoel beer sheva | hapoel | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hapoel_beer_sheva.png |
-| Hapoel haifa | hapoel | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hapoel_haifa.png |
-| Hapoel jerusalem | hapoel | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hapoel_jerusalem.png |
-| Hapoel petah tikva | hapoel | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hapoel_petah_tikva.png |
-| Hapoel tel aviv | hapoel | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hapoel_tel_aviv.png |
-| Hatayspor | hatayspor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hatayspor.png |
-| Heart of midl. | heart | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/heart_of_midl..png |
-| Heart of midlothian fc | heart | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/heart_of_midlothian_fc.png |
-| Hebar pazardzhik | hebar | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hebar_pazardzhik.png |
-| Heerenveen | heerenveen | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/heerenveen.png |
-| Hellas verona | hellas | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hellas_verona.png |
-| Helsingborgs if | helsingborgs | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/helsingborgs_if.png |
-| Heracles almelo | heracles | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/heracles_almelo.png |
-| Hertha bsc | hertha | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hertha_bsc.png |
-| Hibernian fc | hibernian | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hibernian_fc.png |
-| Hnk gorica | hnk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hnk_gorica.png |
-| Hnk hajduk split | hnk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hnk_hajduk_split.png |
-| Hnk rijeka | hnk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hnk_rijeka.png |
-| Hnk sibenik | hnk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hnk_sibenik.png |
-| Hnk vukovar 1991 | hnk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hnk_vukovar_1991.png |
-| Holstein kiel | holstein | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/holstein_kiel.png |
-| Hvidovre if | hvidovre | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hvidovre_if.png |
-| If brommapojkarna | if | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/if_brommapojkarna.png |
-| If elfsborg | if | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/if_elfsborg.png |
-| Ifk göteborg | ifk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ifk_göteborg.png |
-| Ifk norrköping | ifk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ifk_norrköping.png |
-| Ifk värnamo | ifk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ifk_värnamo.png |
-| Ihud bnei sakhnin | ihud | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ihud_bnei_sakhnin.png |
-| Ik sirius | ik | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ik_sirius.png |
-| Ingulets petrove | ingulets | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ingulets_petrove.png |
-| Inter milan | inter | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/inter_milan.png |
-| Ionikos nikeas | ionikos | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ionikos_nikeas.png |
-| Ipswich town | ipswich | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ipswich_town.png |
-| Ironi kiryat shmona | ironi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ironi_kiryat_shmona.png |
-| Ironi tiberias | ironi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ironi_tiberias.png |
-| Istanbul basaksehir fk | istanbul | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/istanbul_basaksehir_fk.png |
-| Istanbulspor | istanbulspor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/istanbulspor.png |
-| Jagiellonia | jagiellonia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/jagiellonia.png |
-| Jagiellonia bialystok | jagiellonia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/jagiellonia_bialystok.png |
-| Juventus | juventus | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/juventus.png |
-| Juventus fc | juventus | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/juventus_fc.png |
-| Kaa gent | kaa | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kaa_gent.png |
-| Kalmar ff | kalmar | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kalmar_ff.png |
-| Karagümrük | karagümrük | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/karagümrük.png |
-| Karpaty lviv | karpaty | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/karpaty_lviv.png |
-| Kas eupen | kas | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kas_eupen.png |
-| Kasimpasa | kasimpasa | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kasimpasa.png |
-| Kayserispor | kayserispor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kayserispor.png |
-| Kecskeméti te | kecskeméti | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kecskeméti_te.png |
-| Kfum-kameratene oslo | kfum-kameratene | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kfum-kameratene_oslo.png |
-| Khimki | khimki | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/khimki.png |
-| Kilmarnock fc | kilmarnock | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kilmarnock_fc.png |
-| Kocaelispor | kocaelispor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kocaelispor.png |
-| Kolos kovalivka | kolos | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kolos_kovalivka.png |
-| Konyaspor | konyaspor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/konyaspor.png |
-| Korona kielce | korona | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/korona_kielce.png |
-| Krasnodar | krasnodar | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/krasnodar.png |
-| Krc genk | krc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/krc_genk.png |
-| Kristiansund bk | kristiansund | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kristiansund_bk.png |
-| Krumovgrad | krumovgrad | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/krumovgrad.png |
-| Krylya sovetov samara | krylya | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/krylya_sovetov_samara.png |
-| Kryvbas kryvyi rig | kryvbas | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kryvbas_kryvyi_rig.png |
-| Kv kortrijk | kv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kv_kortrijk.png |
-| Kv mechelen | kv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kv_mechelen.png |
-| Kv oostende | kv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kv_oostende.png |
-| Kvc westerlo | kvc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kvc_westerlo.png |
-| Lask | lask | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lask.png |
-| Lazio | lazio | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lazio.png |
-| Le havre ac | le | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/le_havre_ac.png |
-| Lech poznan | lech | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lech_poznan.png |
-| Lechia gdansk | lechia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lechia_gdansk.png |
-| Leeds united | leeds | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/leeds_united.png |
-| Legia warszawa | legia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/legia_warszawa.png |
-| Leicester city | leicester | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/leicester_city.png |
-| Levante ud | levante | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/levante_ud.png |
-| Levski sofia | levski | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/levski_sofia.png |
-| Lillestrøm sk | lillestrøm | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lillestrøm_sk.png |
-| Liverpool fc | liverpool | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/liverpool_fc.png |
-| Livingston fc | livingston | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/livingston_fc.png |
-| Livyi bereg kyiv | livyi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/livyi_bereg_kyiv.png |
-| Lks lodz | lks | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lks_lodz.png |
-| Lnz cherkasy | lnz | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lnz_cherkasy.png |
-| Lokomotiv moscow | lokomotiv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lokomotiv_moscow.png |
-| Lokomotiv plovdiv | lokomotiv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lokomotiv_plovdiv.png |
-| Lokomotiv sofia | lokomotiv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lokomotiv_sofia.png |
-| Losc lille | losc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/losc_lille.png |
-| Ludogorets razgrad | ludogorets | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ludogorets_razgrad.png |
-| Luton town | luton | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/luton_town.png |
-| Lyngby bk | lyngby | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lyngby_bk.png |
-| Maccabi bnei reineh | maccabi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/maccabi_bnei_reineh.png |
-| Maccabi haifa | maccabi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/maccabi_haifa.png |
-| Maccabi netanya | maccabi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/maccabi_netanya.png |
-| Maccabi tel aviv | maccabi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/maccabi_tel_aviv.png |
-| Malmö ff | malmö | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/malmö_ff.png |
-| Man city | man | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/man_city.png |
-| Manchester city | manchester | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/manchester_city.png |
-| Manchester united | manchester | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/manchester_united.png |
-| Marseille | marseille | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/marseille.png |
-| Marítimo | marítimo | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/marítimo.png |
-| Metalac | metalac | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/metalac.png |
-| Metalist 1925 | metalist | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/metalist_1925.png |
-| Metalist 1925 kharkiv | metalist | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/metalist_1925_kharkiv.png |
-| Metalist kharkiv | metalist | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/metalist_kharkiv.png |
-| Mfk karvina | mfk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/mfk_karvina.png |
-| Miedz legnica | miedz | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/miedz_legnica.png |
-| Mjällby aif | mjällby | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/mjällby_aif.png |
-| Mke ankaragücü | mke | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/mke_ankaragücü.png |
-| Mladost | mladost | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/mladost.png |
-| Molde fk | molde | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/molde_fk.png |
-| Montana | montana | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/montana.png |
-| Montpellier | montpellier | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/montpellier.png |
-| Montpellier hsc | montpellier | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/montpellier_hsc.png |
-| Moreirense fc | moreirense | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/moreirense_fc.png |
-| Motherwell fc | motherwell | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/motherwell_fc.png |
-| Motor lublin | motor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/motor_lublin.png |
-| Mtk budapest | mtk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/mtk_budapest.png |
-| Nac breda | nac | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nac_breda.png |
-| Nec nijmegen | nec | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nec_nijmegen.png |
-| Newcastle united | newcastle | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/newcastle_united.png |
-| Nk hrvatski dragovoljac | nk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_hrvatski_dragovoljac.png |
-| Nk istra | nk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_istra.png |
-| Nk istra 1961 | nk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_istra_1961.png |
-| Nk lokomotiva zagreb | nk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_lokomotiva_zagreb.png |
-| Nk osijek | nk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_osijek.png |
-| Nk rudes | nk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_rudes.png |
-| Nk varazdin | nk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_varazdin.png |
-| Nk veres rivne | nk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_veres_rivne.png |
-| Norwich | norwich | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/norwich.png |
-| Nottingham forest | nottingham | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nottingham_forest.png |
-| Nyíregyháza spartacus | nyíregyháza | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nyíregyháza_spartacus.png |
-| Obolon kyiv | obolon | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/obolon_kyiv.png |
-| Odds bk | odds | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/odds_bk.png |
-| Odense bk | odense | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/odense_bk.png |
-| Odense boldklub | odense | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/odense_boldklub.png |
-| Ofi crete | ofi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ofi_crete.png |
-| Ofi crete fc | ofi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ofi_crete_fc.png |
-| Ofk beograd | ofk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ofk_beograd.png |
-| Ogc nice | ogc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ogc_nice.png |
-| Oh leuven | oh | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/oh_leuven.png |
-| Olympiacos | olympiacos | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/olympiacos.png |
-| Olympiacos piraeus | olympiacos | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/olympiacos_piraeus.png |
-| Olympique lyon | olympique | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/olympique_lyon.png |
-| Olympique marseille | olympique | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/olympique_marseille.png |
-| Oud-heverlee leuven | oud-heverlee | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/oud-heverlee_leuven.png |
-| Paksi fc | paksi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/paksi_fc.png |
-| Panathinaikos athens | panathinaikos | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/panathinaikos_athens.png |
-| Panathinaikos fc | panathinaikos | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/panathinaikos_fc.png |
-| Panetolikos gfs | panetolikos | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/panetolikos_gfs.png |
-| Panserraikos | panserraikos | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/panserraikos.png |
-| Paok thessaloniki | paok | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/paok_thessaloniki.png |
-| Paris fc | paris | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/paris_fc.png |
-| Paris saint-germain | paris | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/paris_saint-germain.png |
-| Paris sg | paris | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/paris_sg.png |
-| Parma calcio 1913 | parma | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/parma_calcio_1913.png |
-| Pas giannina | pas | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pas_giannina.png |
-| Pas lamia 1964 | pas | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pas_lamia_1964.png |
-| Pec zwolle | pec | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pec_zwolle.png |
-| Pendikspor | pendikspor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pendikspor.png |
-| Petrolul ploiesti | petrolul | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/petrolul_ploiesti.png |
-| Pfk lviv | pfk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pfk_lviv.png |
-| Piast gliwice | piast | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/piast_gliwice.png |
-| Pisa sporting club | pisa | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pisa_sporting_club.png |
-| Pogon szczecin | pogon | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pogon_szczecin.png |
-| Polissya zhytomyr | polissya | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/polissya_zhytomyr.png |
-| Portimonense | portimonense | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/portimonense.png |
-| Portimonense sc | portimonense | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/portimonense_sc.png |
-| Psv eindhoven | psv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/psv_eindhoven.png |
-| Puskás akadémia fc | puskás | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/puskás_akadémia_fc.png |
-| Puszcza niepolomice | puszcza | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/puszcza_niepolomice.png |
-| R charleroi sc | r | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/r_charleroi_sc.png |
-| Raal la louvière | raal | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/raal_la_louvière.png |
-| Radnicki 1923 | radnicki | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/radnicki_1923.png |
-| Radnik | radnik | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/radnik.png |
-| Radomiak radom | radomiak | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/radomiak_radom.png |
-| Rakow czestochowa | rakow | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rakow_czestochowa.png |
-| Raków częstochowa | raków | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/raków_częstochowa.png |
-| Randers fc | randers | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/randers_fc.png |
-| Rangers | rangers | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rangers.png |
-| Rangers fc | rangers | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rangers_fc.png |
-| Rapid vienna | rapid | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rapid_vienna.png |
-| Rayo vallecano | rayo | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rayo_vallecano.png |
-| Rb leipzig | rb | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rb_leipzig.png |
-| Rb salzburg | rb | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rb_salzburg.png |
-| Rc lens | rc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rc_lens.png |
-| Rc strasbourg alsace | rc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rc_strasbourg_alsace.png |
-| Rcd espanyol barcelona | rcd | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rcd_espanyol_barcelona.png |
-| Rcd mallorca | rcd | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rcd_mallorca.png |
-| Real betis balompié | real | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/real_betis_balompié.png |
-| Real madrid | real | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/real_madrid.png |
-| Real oviedo | real | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/real_oviedo.png |
-| Real sociedad | real | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/real_sociedad.png |
-| Real valladolid cf | real | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/real_valladolid_cf.png |
-| Red bull salzburg | red | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/red_bull_salzburg.png |
-| Red star | red | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/red_star.png |
-| Red star belgrade | red | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/red_star_belgrade.png |
-| Rfc seraing | rfc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rfc_seraing.png |
-| Rio ave fc | rio | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rio_ave_fc.png |
-| Rkc waalwijk | rkc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rkc_waalwijk.png |
-| Rosenborg bk | rosenborg | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rosenborg_bk.png |
-| Ross county fc | ross | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ross_county_fc.png |
-| Royal antwerp | royal | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/royal_antwerp.png |
-| Royal antwerp fc | royal | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/royal_antwerp_fc.png |
-| Royal charleroi sc | royal | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/royal_charleroi_sc.png |
-| Royale union saint gilloise | royale | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/royale_union_saint_gilloise.png |
-| Rsc anderlecht | rsc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rsc_anderlecht.png |
-| Rsc charleroi | rsc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rsc_charleroi.png |
-| Rubin kazan | rubin | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rubin_kazan.png |
-| Ruch chorzow | ruch | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ruch_chorzow.png |
-| Rukh lviv | rukh | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rukh_lviv.png |
-| Rwd molenbeek | rwd | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rwd_molenbeek.png |
-| Sampdoria | sampdoria | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sampdoria.png |
-| Samsunspor | samsunspor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/samsunspor.png |
-| Sandefjord fotball | sandefjord | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sandefjord_fotball.png |
-| Santa clara | santa | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/santa_clara.png |
-| Sarpsborg 08 ff | sarpsborg | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sarpsborg_08_ff.png |
-| Sassuolo | sassuolo | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sassuolo.png |
-| Sc austria lustenau | sc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_austria_lustenau.png |
-| Sc braga | sc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_braga.png |
-| Sc cambuur-leeuwarden | sc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_cambuur-leeuwarden.png |
-| Sc cambuur | sc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_cambuur.png |
-| Sc farense | sc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_farense.png |
-| Sc freiburg | sc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_freiburg.png |
-| Sc heerenveen | sc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_heerenveen.png |
-| Sc otelul galati | sc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_otelul_galati.png |
-| Sc poltava | sc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_poltava.png |
-| Sc telstar | sc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_telstar.png |
-| Sco angers | sco | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sco_angers.png |
-| Scr altach | scr | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/scr_altach.png |
-| Sepsi osk sf. gheorghe | sepsi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sepsi_osk_sf._gheorghe.png |
-| Septemvri sofia | septemvri | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/septemvri_sofia.png |
-| Servette fc | servette | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/servette_fc.png |
-| Sevilla fc | sevilla | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sevilla_fc.png |
-| Shakhtar d. | shakhtar | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/shakhtar_d..png |
-| Shakhtar donetsk | shakhtar | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/shakhtar_donetsk.png |
-| Sheffield united | sheffield | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sheffield_united.png |
-| Silkeborg if | silkeborg | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/silkeborg_if.png |
-| Sint-truidense vv | sint-truidense | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sint-truidense_vv.png |
-| Sivasspor | sivasspor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sivasspor.png |
-| Sk austria klagenfurt | sk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_austria_klagenfurt.png |
-| Sk brann | sk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_brann.png |
-| Sk dnipro-1 | sk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_dnipro-1.png |
-| Sk dynamo ceske budejovice | sk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_dynamo_ceske_budejovice.png |
-| Sk sigma olomouc | sk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_sigma_olomouc.png |
-| Sk slavia prague | sk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_slavia_prague.png |
-| Sk sturm graz | sk | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_sturm_graz.png |
-| Sl benfica | sl | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sl_benfica.png |
-| Slask wroclaw | slask | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/slask_wroclaw.png |
-| Slaven belupo koprivnica | slaven | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/slaven_belupo_koprivnica.png |
-| Slavia prague | slavia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/slavia_prague.png |
-| Slavia sofia | slavia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/slavia_sofia.png |
-| Slovacko | slovacko | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/slovacko.png |
-| Slovan liberec | slovan | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/slovan_liberec.png |
-| Sochi | sochi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sochi.png |
-| Southampton | southampton | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/southampton.png |
-| Southampton fc | southampton | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/southampton_fc.png |
-| Sparta rotterdam | sparta | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sparta_rotterdam.png |
-| Spartak | spartak | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/spartak.png |
-| Spartak moscow | spartak | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/spartak_moscow.png |
-| Spartak varna | spartak | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/spartak_varna.png |
-| Spezia calcio | spezia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/spezia_calcio.png |
-| Sporting cp | sporting | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sporting_cp.png |
-| Spurs | spurs | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/spurs.png |
-| Ss lazio | ss | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ss_lazio.png |
-| Ssc napoli | ssc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ssc_napoli.png |
-| St. johnstone | st. | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/st._johnstone.png |
-| St. johnstone fc | st. | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/st._johnstone_fc.png |
-| St. mirren | st. | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/st._mirren.png |
-| St. mirren fc | st. | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/st._mirren_fc.png |
-| Stade brestois 29 | stade | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/stade_brestois_29.png |
-| Stade reims | stade | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/stade_reims.png |
-| Stade rennais | stade | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/stade_rennais.png |
-| Stade rennais fc | stade | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/stade_rennais_fc.png |
-| Stal mielec | stal | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/stal_mielec.png |
-| Standard liège | standard | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/standard_liège.png |
-| Strømsgodset if | strømsgodset | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/strømsgodset_if.png |
-| Sunderland afc | sunderland | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sunderland_afc.png |
-| Sv darmstadt 98 | sv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sv_darmstadt_98.png |
-| Sv ried | sv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sv_ried.png |
-| Sv werder bremen | sv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sv_werder_bremen.png |
-| Sv zulte waregem | sv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sv_zulte_waregem.png |
-| Sönderjyske | sönderjyske | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sönderjyske.png |
-| Termalica | termalica | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/termalica.png |
-| Torino fc | torino | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/torino_fc.png |
-| Torpedo moscow | torpedo | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/torpedo_moscow.png |
-| Tottenham hotspur | tottenham | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/tottenham_hotspur.png |
-| Trabzonspor | trabzonspor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/trabzonspor.png |
-| Tromsø il | tromsø | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/tromsø_il.png |
-| Tsg 1899 hoffenheim | tsg | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/tsg_1899_hoffenheim.png |
-| Tsv hartberg | tsv | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/tsv_hartberg.png |
-| Twente enschede fc | twente | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/twente_enschede_fc.png |
-| Uc sampdoria | uc | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/uc_sampdoria.png |
-| Ud almería | ud | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ud_almería.png |
-| Ud las palmas | ud | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ud_las_palmas.png |
-| Udinese calcio | udinese | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/udinese_calcio.png |
-| Ufa | ufa | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ufa.png |
-| Union saint-gilloise | union | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/union_saint-gilloise.png |
-| Ural yekaterinburg | ural | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ural_yekaterinburg.png |
-| Us cremonese | us | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/us_cremonese.png |
-| Us lecce | us | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/us_lecce.png |
-| Us salernitana 1919 | us | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/us_salernitana_1919.png |
-| Us sassuolo | us | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/us_sassuolo.png |
-| Uta arad | uta | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/uta_arad.png |
-| Valencia | valencia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/valencia.png |
-| Valencia cf | valencia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/valencia_cf.png |
-| Varbergs bois | varbergs | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/varbergs_bois.png |
-| Vejle bk | vejle | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vejle_bk.png |
-| Vejle boldklub | vejle | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vejle_boldklub.png |
-| Venezia | venezia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/venezia.png |
-| Venezia fc | venezia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/venezia_fc.png |
-| Veres rivne | veres | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/veres_rivne.png |
-| Vfb stuttgart | vfb | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vfb_stuttgart.png |
-| Vfl bochum | vfl | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vfl_bochum.png |
-| Vfl wolfsburg | vfl | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vfl_wolfsburg.png |
-| Viborg ff | viborg | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/viborg_ff.png |
-| Viking fk | viking | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/viking_fk.png |
-| Viktoria plzen | viktoria | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/viktoria_plzen.png |
-| Villarreal cf | villarreal | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/villarreal_cf.png |
-| Vit. guimarães | vit. | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vit._guimarães.png |
-| Vitesse | vitesse | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vitesse.png |
-| Vitesse arnhem | vitesse | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vitesse_arnhem.png |
-| Vitória guimarães sc | vitória | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vitória_guimarães_sc.png |
-| Volos nps | volos | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/volos_nps.png |
-| Vorskla poltava | vorskla | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vorskla_poltava.png |
-| Vozdovac | vozdovac | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vozdovac.png |
-| Västerås sk | västerås | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/västerås_sk.png |
-| Vålerenga fotball elite | vålerenga | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vålerenga_fotball_elite.png |
-| Warta poznan | warta | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/warta_poznan.png |
-| Watford fc | watford | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/watford_fc.png |
-| West ham | west | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/west_ham.png |
-| West ham united | west | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/west_ham_united.png |
-| Widzew lodz | widzew | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/widzew_lodz.png |
-| Willem ii | willem | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/willem_ii.png |
-| Willem ii tilburg | willem | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/willem_ii_tilburg.png |
-| Wisla kraków | wisla | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/wisla_kraków.png |
-| Wisla plock | wisla | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/wisla_plock.png |
-| Wolfsberger ac | wolfsberger | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/wolfsberger_ac.png |
-| Wolverhampton wanderers | wolverhampton | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/wolverhampton_wanderers.png |
-| Wsg tirol | wsg | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/wsg_tirol.png |
-| Y. malatyaspor | y. | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/y._malatyaspor.png |
-| Yverdon sport fc | yverdon | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/yverdon_sport_fc.png |
-| Zaglebie lubin | zaglebie | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zaglebie_lubin.png |
-| Zalaegerszegi te fc | zalaegerszegi | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zalaegerszegi_te_fc.png |
-| Zeleznicar pancevo | zeleznicar | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zeleznicar_pancevo.png |
-| Zenit s-pb | zenit | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zenit_s-pb.png |
-| Zenit st. petersburg | zenit | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zenit_st._petersburg.png |
-| Zorya lugansk | zorya | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zorya_lugansk.png |
-| Zulte waregem | zulte | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zulte_waregem.png |
-| Östers if | Östers | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/Östers_if.png |
-| Újpest fc | Újpest | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/Újpest_fc.png |
+```
+https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/<slug>.png
+```
+
+`docs/teams.json` carries the same table for code that would rather not parse
+markdown. Both files are generated by `scripts/build_index.py`.
+
+| Club | League | Seasons | Direct link |
+|---|---|---|---|
+| 1. FC Köln | Germany - Bundesliga | 2021-22 to 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/1._fc_köln.png |
+| 1.FC Heidenheim 1846 | Germany - Bundesliga | 2023-24 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/1.fc_heidenheim_1846.png |
+| 1.FC Köln | Germany - Bundesliga | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/1.fc_köln.png |
+| 1.FC Slovacko | Czech Republic - Chance Liga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/1.fc_slovacko.png |
+| 1.FC Union Berlin | Germany - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/1.fc_union_berlin.png |
+| 1.FSV Mainz 05 | Germany - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/1.fsv_mainz_05.png |
+| Aalborg BK | Denmark - Superliga | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aalborg_bk.png |
+| Aalesunds FK | Norway - Eliteserien | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aalesunds_fk.png |
+| Aarhus GF | Denmark - Superliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aarhus_gf.png |
+| Aberdeen FC | Scotland - Scottish Premiership | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aberdeen_fc.png |
+| AC Ajaccio | France - Ligue 1 | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ac_ajaccio.png |
+| AC Horsens | Denmark - Superliga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ac_horsens.png |
+| AC Milan | Italy - Serie A | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ac_milan.png |
+| AC Monza | Italy - Serie A | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ac_monza.png |
+| AC Sparta Prague | Czech Republic - Chance Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ac_sparta_prague.png |
+| Académico Viseu FC | Portugal - Liga Portugal | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/académico_viseu_fc.png |
+| ACF Fiorentina | Italy - Serie A | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/acf_fiorentina.png |
+| ACSC FC Arges | Romania - SuperLiga | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/acsc_fc_arges.png |
+| ACSM Politehnica Iasi | Romania - SuperLiga | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/acsm_politehnica_iasi.png |
+| Adana Demirspor | Türkiye - Süper Lig | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/adana_demirspor.png |
+| ADO Den Haag | Netherlands - Eredivisie | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ado_den_haag.png |
+| AE Kifisia | Greece - Super League 1 | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ae_kifisia.png |
+| AE Kifisias | Greece - Super League 1 | 2023-24 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ae_kifisias.png |
+| AE Larisa | Greece - Super League 1 | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ae_larisa.png |
+| AEK Athens | Greece - Super League 1 | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aek_athens.png |
+| AFC Bournemouth | England - Premier League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/afc_bournemouth.png |
+| AFC Unirea 04 Slobozia | Romania - SuperLiga | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/afc_unirea_04_slobozia.png |
+| AFK Csikszereda Miercurea Ciuc | Romania - SuperLiga | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/afk_csikszereda_miercurea_ciuc.png |
+| AIK | Sweden - Allsvenskan | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aik.png |
+| AIK Solna | Sweden - Allsvenskan | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aik_solna.png |
+| AJ Auxerre | France - Ligue 1 | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aj_auxerre.png |
+| Ajax | Netherlands - Eredivisie | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ajax.png |
+| Ajax Amsterdam | Netherlands - Eredivisie | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ajax_amsterdam.png |
+| Akhmat Grozny | Russia - Premier Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/akhmat_grozny.png |
+| Akron Togliatti | Russia - Premier Liga | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/akron_togliatti.png |
+| Akron Tolyatti | Russia - Premier Liga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/akron_tolyatti.png |
+| Alanyaspor | Türkiye - Süper Lig | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/alanyaspor.png |
+| Alavés | Spain - LaLiga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/alavés.png |
+| Almere City FC | Netherlands - Eredivisie | 2023-24 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/almere_city_fc.png |
+| Altay SK | Türkiye - Süper Lig | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/altay_sk.png |
+| Amed SK | Türkiye - Süper Lig | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/amed_sk.png |
+| Angers SCO | France - Ligue 1 | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/angers_sco.png |
+| Antalyaspor | Türkiye - Süper Lig | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/antalyaspor.png |
+| APO Levadiakos | Greece - Super League 1 | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/apo_levadiakos.png |
+| Apollon Smyrnis | Greece - Super League 1 | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/apollon_smyrnis.png |
+| Arda Kardzhali | Bulgaria - efbet Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arda_kardzhali.png |
+| Aris Saloniki | Greece - Super League 1 | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aris_saloniki.png |
+| Aris Thessaloniki | Greece - Super League 1 | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aris_thessaloniki.png |
+| Arka Gdynia | Poland - PKO BP Ekstraklasa | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arka_gdynia.png |
+| Arminia Bielefeld | Germany - Bundesliga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arminia_bielefeld.png |
+| Arouca | Portugal - Liga Portugal | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arouca.png |
+| Arsenal | England - Premier League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arsenal.png |
+| Arsenal FC | England - Premier League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arsenal_fc.png |
+| Arsenal Tula | Russia - Premier Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/arsenal_tula.png |
+| AS Monaco | France - Ligue 1 | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/as_monaco.png |
+| AS Roma | Italy - Serie A | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/as_roma.png |
+| AS Saint-Étienne | France - Ligue 1 | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/as_saint-étienne.png |
+| Asteras Aktor | Greece - Super League 1 | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/asteras_aktor.png |
+| Asteras Tripoli | Greece - Super League 1 | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/asteras_tripoli.png |
+| Asteras Tripolis | Greece - Super League 1 | 2022-23 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/asteras_tripolis.png |
+| Aston Villa | England - Premier League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/aston_villa.png |
+| Atalanta BC | Italy - Serie A | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/atalanta_bc.png |
+| Athens Kallithea | Greece - Super League 1 | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/athens_kallithea.png |
+| Athletic | Spain - LaLiga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/athletic.png |
+| Athletic Bilbao | Spain - LaLiga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/athletic_bilbao.png |
+| Atlético de Madrid | Spain - LaLiga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/atlético_de_madrid.png |
+| Atromitos Athen | Greece - Super League 1 | 2021-22 to 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/atromitos_athen.png |
+| Atromitos Athens | Greece - Super League 1 | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/atromitos_athens.png |
+| Austria Vienna | Austria - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/austria_vienna.png |
+| Avs Futebol | Portugal - Liga Portugal | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/avs_futebol.png |
+| AZ Alkmaar | Netherlands - Eredivisie | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/az_alkmaar.png |
+| Baltika Kaliningrad | Russia - Premier Liga | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/baltika_kaliningrad.png |
+| Banik Ostrava | Czech Republic - Chance Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/banik_ostrava.png |
+| Barcelona | Spain - LaLiga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/barcelona.png |
+| Basaksehir | Türkiye - Süper Lig | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/basaksehir.png |
+| Basaksehir FK | Türkiye - Süper Lig | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/basaksehir_fk.png |
+| Bayer 04 Leverkusen | Germany - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bayer_04_leverkusen.png |
+| Bayern Munich | Germany - Bundesliga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bayern_munich.png |
+| Beerschot V.A. | Belgium - Jupiler Pro League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/beerschot_v.a..png |
+| Beerschot VA | Belgium - Jupiler Pro League | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/beerschot_va.png |
+| Beitar Jerusalem | Israel - Ligat ha'Al | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/beitar_jerusalem.png |
+| Belenenses SAD | Portugal - Liga Portugal | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/belenenses_sad.png |
+| Benfica | Portugal - Liga Portugal | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/benfica.png |
+| Beroe Stara Zagora | Bulgaria - efbet Liga | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/beroe_stara_zagora.png |
+| Besiktas | Türkiye - Süper Lig | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/besiktas.png |
+| Besiktas JK | Türkiye - Süper Lig | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/besiktas_jk.png |
+| BK Häcken | Sweden - Allsvenskan | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bk_häcken.png |
+| Boavista FC | Portugal - Liga Portugal | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/boavista_fc.png |
+| Bodrum FK | Türkiye - Süper Lig | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bodrum_fk.png |
+| Bohemians Prague 1905 | Czech Republic - Chance Liga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bohemians_prague_1905.png |
+| Bologna FC 1909 | Italy - Serie A | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bologna_fc_1909.png |
+| Bor. M'gladbach | Germany - Bundesliga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bor._m'gladbach.png |
+| Borussia Dortmund | Germany - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/borussia_dortmund.png |
+| Borussia Mönchengladbach | Germany - Bundesliga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/borussia_mönchengladbach.png |
+| Botev Plovdiv | Bulgaria - efbet Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/botev_plovdiv.png |
+| Botev Vratsa | Bulgaria - efbet Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/botev_vratsa.png |
+| Brentford FC | England - Premier League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/brentford_fc.png |
+| Brighton | England - Premier League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/brighton.png |
+| Brighton & Hove Albion | England - Premier League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/brighton_&_hove_albion.png |
+| Bruk-Bet Termalica Nieciecza | Poland - PKO BP Ekstraklasa | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bruk-bet_termalica_nieciecza.png |
+| Bryne FK | Norway - Eliteserien | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bryne_fk.png |
+| Bröndby IF | Denmark - Superliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bröndby_if.png |
+| BSC Young Boys | Switzerland - Super League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bsc_young_boys.png |
+| Bukovyna Chernivtsi | Ukraine - Premier Liga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bukovyna_chernivtsi.png |
+| Burnley | England - Premier League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/burnley.png |
+| Burnley FC | England - Premier League | 2023-24 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/burnley_fc.png |
+| CA Osasuna | Spain - LaLiga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ca_osasuna.png |
+| Cagliari Calcio | Italy - Serie A | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cagliari_calcio.png |
+| Casa Pia AC | Portugal - Liga Portugal | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/casa_pia_ac.png |
+| Caykur Rizespor | Türkiye - Süper Lig | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/caykur_rizespor.png |
+| CD Leganés | Spain - LaLiga | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cd_leganés.png |
+| CD Nacional | Portugal - Liga Portugal | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cd_nacional.png |
+| CD Santa Clara | Portugal - Liga Portugal | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cd_santa_clara.png |
+| CD Tondela | Portugal - Liga Portugal | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cd_tondela.png |
+| Celta de Vigo | Spain - LaLiga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/celta_de_vigo.png |
+| Celtic FC | Scotland - Scottish Premiership | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/celtic_fc.png |
+| Cercle Brugge | Belgium - Jupiler Pro League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cercle_brugge.png |
+| CF Estrela Amadora | Portugal - Liga Portugal | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cf_estrela_amadora.png |
+| CF Estrela Amadora SAD | Portugal - Liga Portugal | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cf_estrela_amadora_sad.png |
+| CFR Cluj | Romania - SuperLiga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cfr_cluj.png |
+| Chelsea | England - Premier League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/chelsea.png |
+| Chelsea FC | England - Premier League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/chelsea_fc.png |
+| Cherno More Varna | Bulgaria - efbet Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cherno_more_varna.png |
+| Chornomorets Odesa | Ukraine - Premier Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/chornomorets_odesa.png |
+| Chornomorets Odessa | Ukraine - Premier Liga | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/chornomorets_odessa.png |
+| Clermont Foot 63 | France - Ligue 1 | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/clermont_foot_63.png |
+| Club Brugge | Belgium - Jupiler Pro League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/club_brugge.png |
+| Club Brugge KV | Belgium - Jupiler Pro League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/club_brugge_kv.png |
+| Como 1907 | Italy - Serie A | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/como_1907.png |
+| Corum FK | Türkiye - Süper Lig | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/corum_fk.png |
+| Corvinul Hunedoara | Romania - SuperLiga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/corvinul_hunedoara.png |
+| Coventry City | England - Premier League | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/coventry_city.png |
+| Cracovia | Poland - PKO BP Ekstraklasa | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cracovia.png |
+| Crystal Palace | England - Premier League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/crystal_palace.png |
+| CS Marítimo | Portugal - Liga Portugal | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cs_marítimo.png |
+| CS Universitatea Craiova | Romania - SuperLiga | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cs_universitatea_craiova.png |
+| CSKA 1948 | Bulgaria - efbet Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cska_1948.png |
+| CSKA Moscow | Russia - Premier Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cska_moscow.png |
+| CSKA Sofia | Bulgaria - efbet Liga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cska_sofia.png |
+| CSKA-Sofia | Bulgaria - efbet Liga | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cska-sofia.png |
+| Cukaricki | Serbia - Super liga Srbije | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cukaricki.png |
+| Cádiz CF | Spain - LaLiga | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cádiz_cf.png |
+| Debreceni VSC | Hungary - Nemzeti Bajnokság | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/debreceni_vsc.png |
+| Degerfors IF | Sweden - Allsvenskan | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/degerfors_if.png |
+| Deportivo A Coruña | Spain - LaLiga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/deportivo_a_coruña.png |
+| Deportivo Alavés | Spain - LaLiga | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/deportivo_alavés.png |
+| Desna | Ukraine - Premier Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/desna.png |
+| Dinamo Makhachkala | Russia - Premier Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dinamo_makhachkala.png |
+| Dinamo Zagreb | Croatia - SuperSport HNL | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dinamo_zagreb.png |
+| Diósgyőri VTK | Hungary - Nemzeti Bajnokság | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/diósgyőri_vtk.png |
+| Djurgårdens IF | Sweden - Allsvenskan | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/djurgårdens_if.png |
+| Dobrudzha Dobrich | Bulgaria - efbet Liga | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dobrudzha_dobrich.png |
+| Dunav Ruse | Bulgaria - efbet Liga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dunav_ruse.png |
+| Dundee FC | Scotland - Scottish Premiership | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dundee_fc.png |
+| Dundee United FC | Scotland - Scottish Premiership | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dundee_united_fc.png |
+| Dynamo Kyiv | Ukraine - Premier Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dynamo_kyiv.png |
+| Dynamo Moscow | Russia - Premier Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/dynamo_moscow.png |
+| E. Frankfurt | Germany - Bundesliga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/e._frankfurt.png |
+| Eintracht Frankfurt | Germany - Bundesliga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/eintracht_frankfurt.png |
+| Elche CF | Spain - LaLiga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/elche_cf.png |
+| Epicentr Kamyanets-Podilskyi | Ukraine - Premier Liga | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/epicentr_kamyanets-podilskyi.png |
+| Erzurumspor FK | Türkiye - Süper Lig | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/erzurumspor_fk.png |
+| Espanyol | Spain - LaLiga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/espanyol.png |
+| ESTAC Troyes | France - Ligue 1 | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/estac_troyes.png |
+| Estoril Praia | Portugal - Liga Portugal | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/estoril_praia.png |
+| ETO FC Győr | Hungary - Nemzeti Bajnokság | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/eto_fc_győr.png |
+| Everton FC | England - Premier League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/everton_fc.png |
+| Excelsior Rotterdam | Netherlands - Eredivisie | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/excelsior_rotterdam.png |
+| Eyüpspor | Türkiye - Süper Lig | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/eyüpspor.png |
+| Fakel Voronezh | Russia - Premier Liga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fakel_voronezh.png |
+| Falkirk FC | Scotland - Scottish Premiership | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/falkirk_fc.png |
+| Fatih Karagümrük | Türkiye - Süper Lig | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fatih_karagümrük.png |
+| FC Admira Wacker Mödling | Austria - Bundesliga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_admira_wacker_mödling.png |
+| FC Alverca | Portugal - Liga Portugal | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_alverca.png |
+| FC Arouca | Portugal - Liga Portugal | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_arouca.png |
+| FC Ashdod | Israel - Ligat ha'Al | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_ashdod.png |
+| FC Augsburg | Germany - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_augsburg.png |
+| FC Banik Ostrava | Czech Republic - Chance Liga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_banik_ostrava.png |
+| FC Barcelona | Spain - LaLiga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_barcelona.png |
+| FC Basel | Switzerland - Super League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_basel.png |
+| FC Basel 1893 | Switzerland - Super League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_basel_1893.png |
+| FC Bayern  | Germany - Bundesliga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_bayern_.png |
+| FC Blau-Weiss Linz | Austria - Bundesliga | 2023-24 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_blau-weiss_linz.png |
+| FC Bohemians Prague 1905 | Czech Republic - Chance Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_bohemians_prague_1905.png |
+| FC Botosani | Romania - SuperLiga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_botosani.png |
+| FC Buzău | Romania - SuperLiga | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_buzău.png |
+| FC Copenhagen | Denmark - Superliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_copenhagen.png |
+| FC Dinamo 1948 | Romania - SuperLiga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_dinamo_1948.png |
+| FC Emmen | Netherlands - Eredivisie | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_emmen.png |
+| FC Empoli | Italy - Serie A | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_empoli.png |
+| FC Famalicão | Portugal - Liga Portugal | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_famalicão.png |
+| FC Fredericia | Denmark - Superliga | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_fredericia.png |
+| FC Groningen | Netherlands - Eredivisie | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_groningen.png |
+| FC Hermannstadt | Romania - SuperLiga | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_hermannstadt.png |
+| FC Hradec Kralove | Czech Republic - Chance Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_hradec_kralove.png |
+| FC Kharkiv | Ukraine - Premier Liga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_kharkiv.png |
+| FC Khimki | Russia - Premier Liga | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_khimki.png |
+| FC Krasnodar | Russia - Premier Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_krasnodar.png |
+| FC Kudrivka | Ukraine - Premier Liga | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_kudrivka.png |
+| FC Lausanne-Sport | Switzerland - Super League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_lausanne-sport.png |
+| FC Lorient | France - Ligue 1 | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_lorient.png |
+| FC Lugano | Switzerland - Super League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_lugano.png |
+| FC Luzern | Switzerland - Super League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_luzern.png |
+| FC Metaloglobus Bucharest | Romania - SuperLiga | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_metaloglobus_bucharest.png |
+| FC Metz | France - Ligue 1 | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_metz.png |
+| FC Midtjylland | Denmark - Superliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_midtjylland.png |
+| FC Nantes | France - Ligue 1 | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_nantes.png |
+| FC Nordsjaelland | Denmark - Superliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_nordsjaelland.png |
+| FC Oleksandriya | Ukraine - Premier Liga | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_oleksandriya.png |
+| FC Orenburg | Russia - Premier Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_orenburg.png |
+| FC Pari Nizhniy Novgorod | Russia - Premier Liga | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_pari_nizhniy_novgorod.png |
+| FC Paços de Ferreira | Portugal - Liga Portugal | 2021-22 to 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_paços_de_ferreira.png |
+| FC Porto | Portugal - Liga Portugal | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_porto.png |
+| FC Rapid 1923 | Romania - SuperLiga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_rapid_1923.png |
+| FC Rostov | Russia - Premier Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_rostov.png |
+| FC Schalke 04 | Germany - Bundesliga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_schalke_04.png |
+| FC Sion | Switzerland - Super League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_sion.png |
+| FC Slovan Liberec | Czech Republic - Chance Liga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_slovan_liberec.png |
+| FC Sochi | Russia - Premier Liga | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_sochi.png |
+| FC St. Gallen | Switzerland - Super League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_st._gallen.png |
+| FC St. Gallen 1879 | Switzerland - Super League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_st._gallen_1879.png |
+| FC St. Pauli | Germany - Bundesliga | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_st._pauli.png |
+| FC Stade-Lausanne-Ouchy | Switzerland - Super League | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_stade-lausanne-ouchy.png |
+| FC Thun | Switzerland - Super League | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_thun.png |
+| FC Toulouse | France - Ligue 1 | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_toulouse.png |
+| FC Trinity Zlin | Czech Republic - Chance Liga | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_trinity_zlin.png |
+| FC Twente Enschede | Netherlands - Eredivisie | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_twente_enschede.png |
+| FC Universitatea Cluj | Romania - SuperLiga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_universitatea_cluj.png |
+| FC Utrecht | Netherlands - Eredivisie | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_utrecht.png |
+| FC Vaduz | Switzerland - Super League | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_vaduz.png |
+| FC Viktoria Plzen | Czech Republic - Chance Liga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_viktoria_plzen.png |
+| FC Vizela | Portugal - Liga Portugal | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_vizela.png |
+| FC Volendam | Netherlands - Eredivisie | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_volendam.png |
+| FC Voluntari | Romania - SuperLiga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_voluntari.png |
+| FC Winterthur | Switzerland - Super League | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_winterthur.png |
+| FC Zbrojovka Brno | Czech Republic - Chance Liga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_zbrojovka_brno.png |
+| FC Zlin | Czech Republic - Chance Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_zlin.png |
+| FC Zürich | Switzerland - Super League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fc_zürich.png |
+| FCSB | Romania - SuperLiga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fcsb.png |
+| FCV Dender EH | Belgium - Jupiler Pro League | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fcv_dender_eh.png |
+| FCV Farul Constanta | Romania - SuperLiga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fcv_farul_constanta.png |
+| Fehérvár FC | Hungary - Nemzeti Bajnokság | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fehérvár_fc.png |
+| Fenerbahce | Türkiye - Süper Lig | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fenerbahce.png |
+| Fenerbahce SK | Türkiye - Süper Lig | 2021-22 to 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fenerbahce_sk.png |
+| Ferencvárosi TC | Hungary - Nemzeti Bajnokság | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ferencvárosi_tc.png |
+| Feyenoord | Netherlands - Eredivisie | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/feyenoord.png |
+| Feyenoord Rotterdam | Netherlands - Eredivisie | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/feyenoord_rotterdam.png |
+| FK Bodø Glimt | Norway - Eliteserien | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_bodø_glimt.png |
+| FK BodøGlimt | Norway - Eliteserien | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_bodøglimt.png |
+| FK Csikszereda Miercurea Ciuc | Romania - SuperLiga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_csikszereda_miercurea_ciuc.png |
+| FK Cukaricki | Serbia - Super liga Srbije | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_cukaricki.png |
+| FK Dukla Prague | Czech Republic - Chance Liga | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_dukla_prague.png |
+| FK Haugesund | Norway - Eliteserien | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_haugesund.png |
+| FK IMT Belgrad | Serbia - Super liga Srbije | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_imt_belgrad.png |
+| FK Jablonec | Czech Republic - Chance Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_jablonec.png |
+| FK Javor-Matis Ivanjica | Serbia - Super liga Srbije | 2023-24 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_javor-matis_ivanjica.png |
+| FK Jedinstvo Ub | Serbia - Super liga Srbije | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_jedinstvo_ub.png |
+| FK Khimki | Russia - Premier Liga | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_khimki.png |
+| FK Kolubara Lazarevac | Serbia - Super liga Srbije | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_kolubara_lazarevac.png |
+| FK Krasnodar | Russia - Premier Liga | 2022-23 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_krasnodar.png |
+| FK Macva Sabac | Serbia - Super liga Srbije | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_macva_sabac.png |
+| FK Mariupol | Ukraine - Premier Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_mariupol.png |
+| FK Minaj | Ukraine - Premier Liga | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_minaj.png |
+| FK Mlada Boleslav | Czech Republic - Chance Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_mlada_boleslav.png |
+| FK Mladost Lucani | Serbia - Super liga Srbije | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_mladost_lucani.png |
+| FK Napredak Krusevac | Serbia - Super liga Srbije | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_napredak_krusevac.png |
+| FK Nizhny Novgorod | Russia - Premier Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_nizhny_novgorod.png |
+| FK Novi Pazar | Serbia - Super liga Srbije | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_novi_pazar.png |
+| FK Obolon Kyiv | Ukraine - Premier Liga | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_obolon_kyiv.png |
+| FK Oleksandriya | Ukraine - Premier Liga | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_oleksandriya.png |
+| FK Orenburg | Russia - Premier Liga | 2022-23 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_orenburg.png |
+| FK Pardubice | Czech Republic - Chance Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_pardubice.png |
+| FK Partizan Belgrade | Serbia - Super liga Srbije | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_partizan_belgrade.png |
+| FK Polissya Zhytomyr | Ukraine - Premier Liga | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_polissya_zhytomyr.png |
+| FK Proleter Novi Sad | Serbia - Super liga Srbije | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_proleter_novi_sad.png |
+| FK Radnicki 1923 Kragujevac | Serbia - Super liga Srbije | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_radnicki_1923_kragujevac.png |
+| FK Radnicki Nis | Serbia - Super liga Srbije | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_radnicki_nis.png |
+| FK Radnik Surdulica | Serbia - Super liga Srbije | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_radnik_surdulica.png |
+| FK Rostov | Russia - Premier Liga | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_rostov.png |
+| FK Spartak Subotica | Serbia - Super liga Srbije | 2023-24 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_spartak_subotica.png |
+| FK Tekstilac Odzaci | Serbia - Super liga Srbije | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_tekstilac_odzaci.png |
+| FK Teplice | Czech Republic - Chance Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_teplice.png |
+| FK TSC Backa Topola | Serbia - Super liga Srbije | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_tsc_backa_topola.png |
+| FK Vojvodina Novi Sad | Serbia - Super liga Srbije | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_vojvodina_novi_sad.png |
+| FK Vozdovac | Serbia - Super liga Srbije | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_vozdovac.png |
+| FK Zeleznicar Pancevo | Serbia - Super liga Srbije | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_zeleznicar_pancevo.png |
+| FK Zemun | Serbia - Super liga Srbije | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_zemun.png |
+| FK Čukarički | Serbia - Super liga Srbije | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_čukarički.png |
+| Fortuna Sittard | Netherlands - Eredivisie | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fortuna_sittard.png |
+| Fredrikstad FK | Norway - Eliteserien | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fredrikstad_fk.png |
+| Frosinone Calcio | Italy - Serie A | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/frosinone_calcio.png |
+| Fulham FC | England - Premier League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fulham_fc.png |
+| G. Bordeaux | France - Ligue 1 | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/g._bordeaux.png |
+| GAIS | Sweden - Allsvenskan | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gais.png |
+| Galatasaray | Türkiye - Süper Lig | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/galatasaray.png |
+| Galatasaray A.S. | Türkiye - Süper Lig | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/galatasaray_a.s..png |
+| Gaziantep FK | Türkiye - Süper Lig | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gaziantep_fk.png |
+| GD Chaves | Portugal - Liga Portugal | 2022-23 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gd_chaves.png |
+| GD Estoril Praia | Portugal - Liga Portugal | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gd_estoril_praia.png |
+| Genclerbirligi Ankara | Türkiye - Süper Lig | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/genclerbirligi_ankara.png |
+| Genoa CFC | Italy - Serie A | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/genoa_cfc.png |
+| Getafe CF | Spain - LaLiga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/getafe_cf.png |
+| GIF Sundsvall | Sweden - Allsvenskan | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gif_sundsvall.png |
+| Gil Vicente FC | Portugal - Liga Portugal | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gil_vicente_fc.png |
+| Giresunspor | Türkiye - Süper Lig | 2021-22 to 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/giresunspor.png |
+| Girona FC | Spain - LaLiga | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/girona_fc.png |
+| GKS Katowice | Poland - PKO BP Ekstraklasa | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gks_katowice.png |
+| GNK Dinamo Zagreb | Croatia - SuperSport HNL | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gnk_dinamo_zagreb.png |
+| Go Ahead Eagles | Netherlands - Eredivisie | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/go_ahead_eagles.png |
+| Gornik Leczna | Poland - PKO BP Ekstraklasa | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/gornik_leczna.png |
+| Granada CF | Spain - LaLiga | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/granada_cf.png |
+| Grasshopper Club Zurich | Switzerland - Super League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/grasshopper_club_zurich.png |
+| Grazer AK 1902 | Austria - Bundesliga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/grazer_ak_1902.png |
+| Greuther Fürth | Germany - Bundesliga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/greuther_fürth.png |
+| Górnik Zabrze | Poland - PKO BP Ekstraklasa | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/górnik_zabrze.png |
+| Göztepe | Türkiye - Süper Lig | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/göztepe.png |
+| Hajduk Split | Croatia - SuperSport HNL | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hajduk_split.png |
+| Halmstads BK | Sweden - Allsvenskan | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/halmstads_bk.png |
+| Hamarkameratene | Norway - Eliteserien | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hamarkameratene.png |
+| Hamburger SV | Germany - Bundesliga | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hamburger_sv.png |
+| Hammarby IF | Sweden - Allsvenskan | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hammarby_if.png |
+| Hapoel Beer Sheva | Israel - Ligat ha'Al | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hapoel_beer_sheva.png |
+| Hapoel Haifa | Israel - Ligat ha'Al | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hapoel_haifa.png |
+| Hapoel Jerusalem | Israel - Ligat ha'Al | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hapoel_jerusalem.png |
+| Hapoel Petah Tikva | Israel - Ligat ha'Al | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hapoel_petah_tikva.png |
+| Hapoel Ramat Gan | Israel - Ligat ha'Al | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hapoel_ramat_gan.png |
+| Hapoel Tel Aviv | Israel - Ligat ha'Al | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hapoel_tel_aviv.png |
+| Hatayspor | Türkiye - Süper Lig | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hatayspor.png |
+| Heart of Midl. | Scotland - Scottish Premiership | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/heart_of_midl..png |
+| Heart of Midlothian FC | Scotland - Scottish Premiership | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/heart_of_midlothian_fc.png |
+| Hebar Pazardzhik | Bulgaria - efbet Liga | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hebar_pazardzhik.png |
+| Heerenveen | Netherlands - Eredivisie | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/heerenveen.png |
+| Hellas Verona | Italy - Serie A | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hellas_verona.png |
+| Helsingborgs IF | Sweden - Allsvenskan | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/helsingborgs_if.png |
+| Heracles Almelo | Netherlands - Eredivisie | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/heracles_almelo.png |
+| Hertha BSC | Germany - Bundesliga | 2021-22 to 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hertha_bsc.png |
+| Hibernian FC | Scotland - Scottish Premiership | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hibernian_fc.png |
+| HNK Gorica | Croatia - SuperSport HNL | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hnk_gorica.png |
+| HNK Hajduk Split | Croatia - SuperSport HNL | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hnk_hajduk_split.png |
+| HNK Rijeka | Croatia - SuperSport HNL | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hnk_rijeka.png |
+| HNK Sibenik | Croatia - SuperSport HNL | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hnk_sibenik.png |
+| HNK Vukovar 1991 | Croatia - SuperSport HNL | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hnk_vukovar_1991.png |
+| Holstein Kiel | Germany - Bundesliga | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/holstein_kiel.png |
+| Hull City | England - Premier League | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hull_city.png |
+| Hvidovre IF | Denmark - Superliga | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/hvidovre_if.png |
+| IF Brommapojkarna | Sweden - Allsvenskan | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/if_brommapojkarna.png |
+| IF Elfsborg | Sweden - Allsvenskan | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/if_elfsborg.png |
+| IFK Göteborg | Sweden - Allsvenskan | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ifk_göteborg.png |
+| IFK Norrköping | Sweden - Allsvenskan | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ifk_norrköping.png |
+| IFK Värnamo | Sweden - Allsvenskan | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ifk_värnamo.png |
+| Ihud Bnei Sakhnin | Israel - Ligat ha'Al | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ihud_bnei_sakhnin.png |
+| IK Sirius | Sweden - Allsvenskan | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ik_sirius.png |
+| IK Start | Norway - Eliteserien | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ik_start.png |
+| Ingulets Petrove | Ukraine - Premier Liga | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ingulets_petrove.png |
+| Inter Milan | Italy - Serie A | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/inter_milan.png |
+| Ionikos Nikeas | Greece - Super League 1 | 2021-22 to 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ionikos_nikeas.png |
+| Ipswich Town | England - Premier League | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ipswich_town.png |
+| Iraklis Thessaloniki | Greece - Super League 1 | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/iraklis_thessaloniki.png |
+| Ironi Kiryat Shmona | Israel - Ligat ha'Al | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ironi_kiryat_shmona.png |
+| Ironi Tiberias | Israel - Ligat ha'Al | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ironi_tiberias.png |
+| Istanbul Basaksehir FK | Türkiye - Süper Lig | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/istanbul_basaksehir_fk.png |
+| Istanbulspor | Türkiye - Süper Lig | 2022-23 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/istanbulspor.png |
+| Jagiellonia | Poland - PKO BP Ekstraklasa | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/jagiellonia.png |
+| Jagiellonia Bialystok | Poland - PKO BP Ekstraklasa | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/jagiellonia_bialystok.png |
+| Juventus | Italy - Serie A | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/juventus.png |
+| Juventus FC | Italy - Serie A | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/juventus_fc.png |
+| KAA Gent | Belgium - Jupiler Pro League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kaa_gent.png |
+| Kalamata FC | Greece - Super League 1 | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kalamata_fc.png |
+| Kalmar FF | Sweden - Allsvenskan | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kalmar_ff.png |
+| Karagümrük | Türkiye - Süper Lig | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/karagümrük.png |
+| Karpaty Lviv | Ukraine - Premier Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/karpaty_lviv.png |
+| KAS Eupen | Belgium - Jupiler Pro League | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kas_eupen.png |
+| Kasimpasa | Türkiye - Süper Lig | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kasimpasa.png |
+| Kayserispor | Türkiye - Süper Lig | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kayserispor.png |
+| Kecskeméti TE | Hungary - Nemzeti Bajnokság | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kecskeméti_te.png |
+| KFUM-Kameratene Oslo | Norway - Eliteserien | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kfum-kameratene_oslo.png |
+| Khimki | Russia - Premier Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/khimki.png |
+| Kilmarnock FC | Scotland - Scottish Premiership | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kilmarnock_fc.png |
+| Kocaelispor | Türkiye - Süper Lig | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kocaelispor.png |
+| Kolos Kovalivka | Ukraine - Premier Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kolos_kovalivka.png |
+| Konyaspor | Türkiye - Süper Lig | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/konyaspor.png |
+| Korona Kielce | Poland - PKO BP Ekstraklasa | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/korona_kielce.png |
+| Krasnodar | Russia - Premier Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/krasnodar.png |
+| KRC Genk | Belgium - Jupiler Pro League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/krc_genk.png |
+| Kristiansund BK | Norway - Eliteserien | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kristiansund_bk.png |
+| Krumovgrad | Bulgaria - efbet Liga | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/krumovgrad.png |
+| Krylya Sovetov Samara | Russia - Premier Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/krylya_sovetov_samara.png |
+| Kryvbas Kryvyi Rig | Ukraine - Premier Liga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kryvbas_kryvyi_rig.png |
+| KV Kortrijk | Belgium - Jupiler Pro League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kv_kortrijk.png |
+| KV Mechelen | Belgium - Jupiler Pro League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kv_mechelen.png |
+| KV Oostende | Belgium - Jupiler Pro League | 2021-22 to 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kv_oostende.png |
+| KVC Westerlo | Belgium - Jupiler Pro League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/kvc_westerlo.png |
+| LASK | Austria - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lask.png |
+| Lazio | Italy - Serie A | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lazio.png |
+| Le Havre AC | France - Ligue 1 | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/le_havre_ac.png |
+| Le Mans FC | France - Ligue 1 | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/le_mans_fc.png |
+| Lech Poznan | Poland - PKO BP Ekstraklasa | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lech_poznan.png |
+| Lechia Gdansk | Poland - PKO BP Ekstraklasa | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lechia_gdansk.png |
+| Leeds United | England - Premier League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/leeds_united.png |
+| Legia Warszawa | Poland - PKO BP Ekstraklasa | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/legia_warszawa.png |
+| Leicester City | England - Premier League | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/leicester_city.png |
+| Levadiakos | Greece - Super League 1 | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/levadiakos.png |
+| Levante UD | Spain - LaLiga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/levante_ud.png |
+| Levski Sofia | Bulgaria - efbet Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/levski_sofia.png |
+| Lillestrøm SK | Norway - Eliteserien | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lillestrøm_sk.png |
+| Liverpool FC | England - Premier League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/liverpool_fc.png |
+| Livingston FC | Scotland - Scottish Premiership | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/livingston_fc.png |
+| Livyi Bereg Kyiv | Ukraine - Premier Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/livyi_bereg_kyiv.png |
+| LKS Lodz | Poland - PKO BP Ekstraklasa | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lks_lodz.png |
+| LNZ Cherkasy | Ukraine - Premier Liga | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lnz_cherkasy.png |
+| Lokomotiv Moscow | Russia - Premier Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lokomotiv_moscow.png |
+| Lokomotiv Plovdiv | Bulgaria - efbet Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lokomotiv_plovdiv.png |
+| Lokomotiv Sofia | Bulgaria - efbet Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lokomotiv_sofia.png |
+| Lommel SK | Belgium - Jupiler Pro League | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lommel_sk.png |
+| LOSC Lille | France - Ligue 1 | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/losc_lille.png |
+| Ludogorets Razgrad | Bulgaria - efbet Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ludogorets_razgrad.png |
+| Luton Town | England - Premier League | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/luton_town.png |
+| Lyngby BK | Denmark - Superliga | 2022-23 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lyngby_bk.png |
+| Lyngby Boldklub | Denmark - Superliga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/lyngby_boldklub.png |
+| Maccabi Bnei Reineh | Israel - Ligat ha'Al | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/maccabi_bnei_reineh.png |
+| Maccabi Haifa | Israel - Ligat ha'Al | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/maccabi_haifa.png |
+| Maccabi Netanya | Israel - Ligat ha'Al | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/maccabi_netanya.png |
+| Maccabi Petah Tikva | Israel - Ligat ha'Al | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/maccabi_petah_tikva.png |
+| Maccabi Tel Aviv | Israel - Ligat ha'Al | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/maccabi_tel_aviv.png |
+| Malmö FF | Sweden - Allsvenskan | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/malmö_ff.png |
+| Man City | England - Premier League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/man_city.png |
+| Manchester City | England - Premier League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/manchester_city.png |
+| Manchester United | England - Premier League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/manchester_united.png |
+| Marseille | France - Ligue 1 | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/marseille.png |
+| Marítimo | Portugal - Liga Portugal | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/marítimo.png |
+| Metalac | Serbia - Super liga Srbije | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/metalac.png |
+| Metalist 1925 | Ukraine - Premier Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/metalist_1925.png |
+| Metalist 1925 Kharkiv | Ukraine - Premier Liga | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/metalist_1925_kharkiv.png |
+| Metalist Kharkiv | Ukraine - Premier Liga | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/metalist_kharkiv.png |
+| MFK Karvina | Czech Republic - Chance Liga | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/mfk_karvina.png |
+| Miedz Legnica | Poland - PKO BP Ekstraklasa | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/miedz_legnica.png |
+| Mjällby AIF | Sweden - Allsvenskan | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/mjällby_aif.png |
+| MKE Ankaragücü | Türkiye - Süper Lig | 2022-23 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/mke_ankaragücü.png |
+| Mladost | Serbia - Super liga Srbije | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/mladost.png |
+| Molde FK | Norway - Eliteserien | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/molde_fk.png |
+| Montana | Bulgaria - efbet Liga | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/montana.png |
+| Montpellier | France - Ligue 1 | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/montpellier.png |
+| Montpellier HSC | France - Ligue 1 | 2022-23 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/montpellier_hsc.png |
+| Moreirense FC | Portugal - Liga Portugal | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/moreirense_fc.png |
+| Motherwell FC | Scotland - Scottish Premiership | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/motherwell_fc.png |
+| Motor Lublin | Poland - PKO BP Ekstraklasa | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/motor_lublin.png |
+| MTK Budapest | Hungary - Nemzeti Bajnokság | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/mtk_budapest.png |
+| Málaga CF | Spain - LaLiga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/málaga_cf.png |
+| NAC Breda | Netherlands - Eredivisie | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nac_breda.png |
+| NEC Nijmegen | Netherlands - Eredivisie | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nec_nijmegen.png |
+| Newcastle United | England - Premier League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/newcastle_united.png |
+| NK Hrvatski Dragovoljac | Croatia - SuperSport HNL | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_hrvatski_dragovoljac.png |
+| NK Istra | Croatia - SuperSport HNL | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_istra.png |
+| NK Istra 1961 | Croatia - SuperSport HNL | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_istra_1961.png |
+| NK Lokomotiva Zagreb | Croatia - SuperSport HNL | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_lokomotiva_zagreb.png |
+| NK Osijek | Croatia - SuperSport HNL | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_osijek.png |
+| NK Rudes | Croatia - SuperSport HNL | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_rudes.png |
+| NK Varazdin | Croatia - SuperSport HNL | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_varazdin.png |
+| NK Veres Rivne | Ukraine - Premier Liga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nk_veres_rivne.png |
+| Norwich | England - Premier League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/norwich.png |
+| Nottingham Forest | England - Premier League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nottingham_forest.png |
+| Nyíregyháza Spartacus | Hungary - Nemzeti Bajnokság | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/nyíregyháza_spartacus.png |
+| Obolon Kyiv | Ukraine - Premier Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/obolon_kyiv.png |
+| Odds BK | Norway - Eliteserien | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/odds_bk.png |
+| Odense BK | Denmark - Superliga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/odense_bk.png |
+| Odense Boldklub | Denmark - Superliga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/odense_boldklub.png |
+| OFI Crete | Greece - Super League 1 | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ofi_crete.png |
+| OFI Crete FC | Greece - Super League 1 | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ofi_crete_fc.png |
+| OFK Beograd | Serbia - Super liga Srbije | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ofk_beograd.png |
+| OGC Nice | France - Ligue 1 | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ogc_nice.png |
+| OH Leuven | Belgium - Jupiler Pro League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/oh_leuven.png |
+| Olympiacos | Greece - Super League 1 | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/olympiacos.png |
+| Olympiacos Piraeus | Greece - Super League 1 | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/olympiacos_piraeus.png |
+| Olympique Lyon | France - Ligue 1 | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/olympique_lyon.png |
+| Olympique Marseille | France - Ligue 1 | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/olympique_marseille.png |
+| Oud-Heverlee Leuven | Belgium - Jupiler Pro League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/oud-heverlee_leuven.png |
+| Paksi FC | Hungary - Nemzeti Bajnokság | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/paksi_fc.png |
+| Panathinaikos | Greece - Super League 1 | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/panathinaikos.png |
+| Panathinaikos Athens | Greece - Super League 1 | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/panathinaikos_athens.png |
+| Panathinaikos FC | Greece - Super League 1 | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/panathinaikos_fc.png |
+| Panetolikos | Greece - Super League 1 | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/panetolikos.png |
+| Panetolikos GFS | Greece - Super League 1 | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/panetolikos_gfs.png |
+| Panserraikos | Greece - Super League 1 | 2023-24 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/panserraikos.png |
+| PAOK Thessaloniki | Greece - Super League 1 | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/paok_thessaloniki.png |
+| Paris FC | France - Ligue 1 | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/paris_fc.png |
+| Paris Saint-Germain | France - Ligue 1 | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/paris_saint-germain.png |
+| Paris SG | France - Ligue 1 | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/paris_sg.png |
+| Parma Calcio 1913 | Italy - Serie A | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/parma_calcio_1913.png |
+| PAS Giannina | Greece - Super League 1 | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pas_giannina.png |
+| PAS Lamia 1964 | Greece - Super League 1 | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pas_lamia_1964.png |
+| PEC Zwolle | Netherlands - Eredivisie | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pec_zwolle.png |
+| Pendikspor | Türkiye - Süper Lig | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pendikspor.png |
+| Petrolul Ploiesti | Romania - SuperLiga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/petrolul_ploiesti.png |
+| PFK Lviv | Ukraine - Premier Liga | 2021-22 to 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pfk_lviv.png |
+| Piast Gliwice | Poland - PKO BP Ekstraklasa | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/piast_gliwice.png |
+| Pisa Sporting Club | Italy - Serie A | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pisa_sporting_club.png |
+| Pogon Szczecin | Poland - PKO BP Ekstraklasa | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/pogon_szczecin.png |
+| Polissya Zhytomyr | Ukraine - Premier Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/polissya_zhytomyr.png |
+| Portimonense | Portugal - Liga Portugal | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/portimonense.png |
+| Portimonense SC | Portugal - Liga Portugal | 2022-23 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/portimonense_sc.png |
+| PSV Eindhoven | Netherlands - Eredivisie | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/psv_eindhoven.png |
+| Puskás Akadémia FC | Hungary - Nemzeti Bajnokság | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/puskás_akadémia_fc.png |
+| Puszcza Niepolomice | Poland - PKO BP Ekstraklasa | 2023-24 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/puszcza_niepolomice.png |
+| R Charleroi SC | Belgium - Jupiler Pro League | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/r_charleroi_sc.png |
+| RAAL La Louvière | Belgium - Jupiler Pro League | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/raal_la_louvière.png |
+| Racing Santander | Spain - LaLiga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/racing_santander.png |
+| Radnicki 1923 | Serbia - Super liga Srbije | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/radnicki_1923.png |
+| Radnik | Serbia - Super liga Srbije | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/radnik.png |
+| Radomiak Radom | Poland - PKO BP Ekstraklasa | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/radomiak_radom.png |
+| Rakow Czestochowa | Poland - PKO BP Ekstraklasa | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rakow_czestochowa.png |
+| Raków Częstochowa | Poland - PKO BP Ekstraklasa | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/raków_częstochowa.png |
+| Randers FC | Denmark - Superliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/randers_fc.png |
+| Rangers | Scotland - Scottish Premiership | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rangers.png |
+| Rangers FC | Scotland - Scottish Premiership | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rangers_fc.png |
+| Rapid Vienna | Austria - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rapid_vienna.png |
+| Rayo Vallecano | Spain - LaLiga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rayo_vallecano.png |
+| RB Leipzig | Germany - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rb_leipzig.png |
+| RB Salzburg | Austria - Bundesliga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rb_salzburg.png |
+| RC Lens | France - Ligue 1 | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rc_lens.png |
+| RC Strasbourg Alsace | France - Ligue 1 | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rc_strasbourg_alsace.png |
+| RCD Espanyol Barcelona | Spain - LaLiga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rcd_espanyol_barcelona.png |
+| RCD Mallorca | Spain - LaLiga | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rcd_mallorca.png |
+| Real Betis Balompié | Spain - LaLiga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/real_betis_balompié.png |
+| Real Madrid | Spain - LaLiga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/real_madrid.png |
+| Real Oviedo | Spain - LaLiga | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/real_oviedo.png |
+| Real Sociedad | Spain - LaLiga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/real_sociedad.png |
+| Real Valladolid CF | Spain - LaLiga | 2022-23 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/real_valladolid_cf.png |
+| Red Bull Salzburg | Austria - Bundesliga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/red_bull_salzburg.png |
+| Red Star | Serbia - Super liga Srbije | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/red_star.png |
+| Red Star Belgrade | Serbia - Super liga Srbije | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/red_star_belgrade.png |
+| RFC Seraing | Belgium - Jupiler Pro League | 2021-22 to 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rfc_seraing.png |
+| Rio Ave FC | Portugal - Liga Portugal | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rio_ave_fc.png |
+| RKC Waalwijk | Netherlands - Eredivisie | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rkc_waalwijk.png |
+| Rodina Moscow | Russia - Premier Liga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rodina_moscow.png |
+| Rosenborg BK | Norway - Eliteserien | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rosenborg_bk.png |
+| Ross County FC | Scotland - Scottish Premiership | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ross_county_fc.png |
+| Royal Antwerp | Belgium - Jupiler Pro League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/royal_antwerp.png |
+| Royal Antwerp FC | Belgium - Jupiler Pro League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/royal_antwerp_fc.png |
+| Royal Charleroi SC | Belgium - Jupiler Pro League | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/royal_charleroi_sc.png |
+| Royale Union Saint Gilloise | Belgium - Jupiler Pro League | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/royale_union_saint_gilloise.png |
+| RSC Anderlecht | Belgium - Jupiler Pro League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rsc_anderlecht.png |
+| RSC Charleroi | Belgium - Jupiler Pro League | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rsc_charleroi.png |
+| Rubin Kazan | Russia - Premier Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rubin_kazan.png |
+| Ruch Chorzow | Poland - PKO BP Ekstraklasa | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ruch_chorzow.png |
+| Rukh Lviv | Ukraine - Premier Liga | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rukh_lviv.png |
+| RWD Molenbeek | Belgium - Jupiler Pro League | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/rwd_molenbeek.png |
+| Sampdoria | Italy - Serie A | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sampdoria.png |
+| Samsunspor | Türkiye - Süper Lig | 2023-24 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/samsunspor.png |
+| Sandefjord Fotball | Norway - Eliteserien | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sandefjord_fotball.png |
+| Santa Clara | Portugal - Liga Portugal | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/santa_clara.png |
+| Sarpsborg 08 FF | Norway - Eliteserien | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sarpsborg_08_ff.png |
+| Sassuolo | Italy - Serie A | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sassuolo.png |
+| SC Austria Lustenau | Austria - Bundesliga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_austria_lustenau.png |
+| SC Braga | Portugal - Liga Portugal | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_braga.png |
+| SC Cambuur | Netherlands - Eredivisie | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_cambuur.png |
+| SC Cambuur Leeuwarden | Netherlands - Eredivisie | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_cambuur_leeuwarden.png |
+| SC Cambuur-Leeuwarden | Netherlands - Eredivisie | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_cambuur-leeuwarden.png |
+| SC Farense | Portugal - Liga Portugal | 2023-24 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_farense.png |
+| SC Freiburg | Germany - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_freiburg.png |
+| SC Heerenveen | Netherlands - Eredivisie | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_heerenveen.png |
+| SC Otelul Galati | Romania - SuperLiga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_otelul_galati.png |
+| SC Paderborn 07 | Germany - Bundesliga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_paderborn_07.png |
+| SC Poltava | Ukraine - Premier Liga | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_poltava.png |
+| SC Telstar | Netherlands - Eredivisie | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sc_telstar.png |
+| SCO Angers | France - Ligue 1 | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sco_angers.png |
+| SCR Altach | Austria - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/scr_altach.png |
+| Sepsi OSK Sf. Gheorghe | Romania - SuperLiga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sepsi_osk_sf._gheorghe.png |
+| Septemvri Sofia | Bulgaria - efbet Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/septemvri_sofia.png |
+| Servette FC | Switzerland - Super League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/servette_fc.png |
+| Sevilla FC | Spain - LaLiga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sevilla_fc.png |
+| Shakhtar D. | Ukraine - Premier Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/shakhtar_d..png |
+| Shakhtar Donetsk | Ukraine - Premier Liga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/shakhtar_donetsk.png |
+| Sheffield United | England - Premier League | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sheffield_united.png |
+| Silkeborg IF | Denmark - Superliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/silkeborg_if.png |
+| Sint-Truidense VV | Belgium - Jupiler Pro League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sint-truidense_vv.png |
+| Sivasspor | Türkiye - Süper Lig | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sivasspor.png |
+| SK Artis Brno | Czech Republic - Chance Liga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_artis_brno.png |
+| SK Austria Klagenfurt | Austria - Bundesliga | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_austria_klagenfurt.png |
+| SK Beveren | Belgium - Jupiler Pro League | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_beveren.png |
+| SK Brann | Norway - Eliteserien | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_brann.png |
+| SK Dnipro-1 | Ukraine - Premier Liga | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_dnipro-1.png |
+| SK Dynamo Ceske Budejovice | Czech Republic - Chance Liga | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_dynamo_ceske_budejovice.png |
+| SK Sigma Olomouc | Czech Republic - Chance Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_sigma_olomouc.png |
+| SK Slavia Prague | Czech Republic - Chance Liga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_slavia_prague.png |
+| SK Sturm Graz | Austria - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sk_sturm_graz.png |
+| SL Benfica | Portugal - Liga Portugal | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sl_benfica.png |
+| Slask Wroclaw | Poland - PKO BP Ekstraklasa | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/slask_wroclaw.png |
+| Slaven Belupo Koprivnica | Croatia - SuperSport HNL | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/slaven_belupo_koprivnica.png |
+| Slavia Prague | Czech Republic - Chance Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/slavia_prague.png |
+| Slavia Sofia | Bulgaria - efbet Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/slavia_sofia.png |
+| Slovacko | Czech Republic - Chance Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/slovacko.png |
+| Slovan Liberec | Czech Republic - Chance Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/slovan_liberec.png |
+| Sochi | Russia - Premier Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sochi.png |
+| Southampton | England - Premier League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/southampton.png |
+| Southampton FC | England - Premier League | 2022-23 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/southampton_fc.png |
+| Sparta Rotterdam | Netherlands - Eredivisie | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sparta_rotterdam.png |
+| Spartak | Serbia - Super liga Srbije | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/spartak.png |
+| Spartak Moscow | Russia - Premier Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/spartak_moscow.png |
+| Spartak Varna | Bulgaria - efbet Liga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/spartak_varna.png |
+| Spezia Calcio | Italy - Serie A | 2021-22 to 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/spezia_calcio.png |
+| Sporting CP | Portugal - Liga Portugal | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sporting_cp.png |
+| Spurs | England - Premier League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/spurs.png |
+| SS Lazio | Italy - Serie A | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ss_lazio.png |
+| SSC Napoli | Italy - Serie A | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ssc_napoli.png |
+| St. Johnstone | Scotland - Scottish Premiership | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/st._johnstone.png |
+| St. Johnstone FC | Scotland - Scottish Premiership | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/st._johnstone_fc.png |
+| St. Mirren | Scotland - Scottish Premiership | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/st._mirren.png |
+| St. Mirren FC | Scotland - Scottish Premiership | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/st._mirren_fc.png |
+| Stade Brestois 29 | France - Ligue 1 | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/stade_brestois_29.png |
+| Stade Reims | France - Ligue 1 | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/stade_reims.png |
+| Stade Rennais | France - Ligue 1 | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/stade_rennais.png |
+| Stade Rennais FC | France - Ligue 1 | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/stade_rennais_fc.png |
+| Stal Mielec | Poland - PKO BP Ekstraklasa | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/stal_mielec.png |
+| Standard Liège | Belgium - Jupiler Pro League | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/standard_liège.png |
+| Strømsgodset IF | Norway - Eliteserien | 2024-25 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/strømsgodset_if.png |
+| Sunderland AFC | England - Premier League | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sunderland_afc.png |
+| SV 07 Elversberg | Germany - Bundesliga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sv_07_elversberg.png |
+| SV Darmstadt 98 | Germany - Bundesliga | 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sv_darmstadt_98.png |
+| SV Ried | Austria - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sv_ried.png |
+| SV Werder Bremen | Germany - Bundesliga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sv_werder_bremen.png |
+| SV Zulte Waregem | Belgium - Jupiler Pro League | 2021-22 to 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sv_zulte_waregem.png |
+| Sönderjyske | Denmark - Superliga | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sönderjyske.png |
+| Sönderjyske Fodbold | Denmark - Superliga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/sönderjyske_fodbold.png |
+| Termalica | Poland - PKO BP Ekstraklasa | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/termalica.png |
+| Torino FC | Italy - Serie A | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/torino_fc.png |
+| Torpedo Moscow | Russia - Premier Liga | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/torpedo_moscow.png |
+| Tottenham Hotspur | England - Premier League | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/tottenham_hotspur.png |
+| Trabzonspor | Türkiye - Süper Lig | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/trabzonspor.png |
+| Tromsø IL | Norway - Eliteserien | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/tromsø_il.png |
+| TSG 1899 Hoffenheim | Germany - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/tsg_1899_hoffenheim.png |
+| TSV Hartberg | Austria - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/tsv_hartberg.png |
+| Twente Enschede FC | Netherlands - Eredivisie | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/twente_enschede_fc.png |
+| UC Sampdoria | Italy - Serie A | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/uc_sampdoria.png |
+| UD Almería | Spain - LaLiga | 2022-23 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ud_almería.png |
+| UD Las Palmas | Spain - LaLiga | 2023-24 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ud_las_palmas.png |
+| Udinese Calcio | Italy - Serie A | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/udinese_calcio.png |
+| Ufa | Russia - Premier Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ufa.png |
+| Union Saint-Gilloise | Belgium - Jupiler Pro League | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/union_saint-gilloise.png |
+| Universitatea Craiova | Romania - SuperLiga | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/universitatea_craiova.png |
+| Ural Yekaterinburg | Russia - Premier Liga | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ural_yekaterinburg.png |
+| US Cremonese | Italy - Serie A | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/us_cremonese.png |
+| US Lecce | Italy - Serie A | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/us_lecce.png |
+| US Salernitana 1919 | Italy - Serie A | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/us_salernitana_1919.png |
+| US Sassuolo | Italy - Serie A | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/us_sassuolo.png |
+| UTA Arad | Romania - SuperLiga | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/uta_arad.png |
+| Valencia | Spain - LaLiga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/valencia.png |
+| Valencia CF | Spain - LaLiga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/valencia_cf.png |
+| Varbergs BoIS | Sweden - Allsvenskan | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/varbergs_bois.png |
+| Vejle BK | Denmark - Superliga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vejle_bk.png |
+| Vejle Boldklub | Denmark - Superliga | 2023-24 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vejle_boldklub.png |
+| Venezia | Italy - Serie A | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/venezia.png |
+| Venezia FC | Italy - Serie A | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/venezia_fc.png |
+| Veres Rivne | Ukraine - Premier Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/veres_rivne.png |
+| VfB Stuttgart | Germany - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vfb_stuttgart.png |
+| VfL Bochum | Germany - Bundesliga | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vfl_bochum.png |
+| VfL Wolfsburg | Germany - Bundesliga | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vfl_wolfsburg.png |
+| Viborg FF | Denmark - Superliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/viborg_ff.png |
+| Viking FK | Norway - Eliteserien | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/viking_fk.png |
+| Viktoria Plzen | Czech Republic - Chance Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/viktoria_plzen.png |
+| Villarreal CF | Spain - LaLiga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/villarreal_cf.png |
+| Vit. Guimarães | Portugal - Liga Portugal | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vit._guimarães.png |
+| Vitesse | Netherlands - Eredivisie | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vitesse.png |
+| Vitesse Arnhem | Netherlands - Eredivisie | 2022-23 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vitesse_arnhem.png |
+| Vitória Guimarães SC | Portugal - Liga Portugal | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vitória_guimarães_sc.png |
+| Volos NFC | Greece - Super League 1 | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/volos_nfc.png |
+| Volos NPS | Greece - Super League 1 | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/volos_nps.png |
+| Vorskla Poltava | Ukraine - Premier Liga | 2021-22 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vorskla_poltava.png |
+| Vozdovac | Serbia - Super liga Srbije | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vozdovac.png |
+| Västerås SK | Sweden - Allsvenskan | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/västerås_sk.png |
+| Vålerenga Fotball Elite | Norway - Eliteserien | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/vålerenga_fotball_elite.png |
+| Warta Poznan | Poland - PKO BP Ekstraklasa | 2021-22 to 2023-24 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/warta_poznan.png |
+| Watford FC | England - Premier League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/watford_fc.png |
+| West Ham | England - Premier League | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/west_ham.png |
+| West Ham United | England - Premier League | 2022-23 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/west_ham_united.png |
+| Widzew Lodz | Poland - PKO BP Ekstraklasa | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/widzew_lodz.png |
+| Wieczysta Krakow | Poland - PKO BP Ekstraklasa | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/wieczysta_krakow.png |
+| Willem II | Netherlands - Eredivisie | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/willem_ii.png |
+| Willem II Tilburg | Netherlands - Eredivisie | 2024-25 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/willem_ii_tilburg.png |
+| Wisla Kraków | Poland - PKO BP Ekstraklasa | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/wisla_kraków.png |
+| Wisla Plock | Poland - PKO BP Ekstraklasa | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/wisla_plock.png |
+| Wolfsberger AC | Austria - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/wolfsberger_ac.png |
+| Wolverhampton Wanderers | England - Premier League | 2021-22 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/wolverhampton_wanderers.png |
+| WSG Tirol | Austria - Bundesliga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/wsg_tirol.png |
+| Y. Malatyaspor | Türkiye - Süper Lig | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/y._malatyaspor.png |
+| Yverdon Sport FC | Switzerland - Super League | 2023-24 to 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/yverdon_sport_fc.png |
+| Zaglebie Lubin | Poland - PKO BP Ekstraklasa | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zaglebie_lubin.png |
+| Zalaegerszegi TE FC | Hungary - Nemzeti Bajnokság | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zalaegerszegi_te_fc.png |
+| Zeleznicar Pancevo | Serbia - Super liga Srbije | 2023-24 to 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zeleznicar_pancevo.png |
+| Zenit S-Pb | Russia - Premier Liga | 2021-22 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zenit_s-pb.png |
+| Zenit St. Petersburg | Russia - Premier Liga | 2022-23 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zenit_st._petersburg.png |
+| Zorya Lugansk | Ukraine - Premier Liga | 2021-22 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zorya_lugansk.png |
+| Zulte Waregem | Belgium - Jupiler Pro League | 2025-26 to 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/zulte_waregem.png |
+| Örgryte IS | Sweden - Allsvenskan | 2026-27 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/örgryte_is.png |
+| Östers IF | Sweden - Allsvenskan | 2025-26 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/östers_if.png |
+| Újpest FC | Hungary - Nemzeti Bajnokság | 2024-25 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/újpest_fc.png |
+| Ümraniyespor | Türkiye - Süper Lig | 2022-23 | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/ümraniyespor.png |
+
+## Alternate spellings
+
+Earlier builds named these files differently. They still resolve, and they
+point at the same club.
+
+| File | Same club as | Direct link |
+|---|---|---|
+| as_saint-Étienne | AS Saint-Étienne | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/as_saint-Étienne.png |
+| fk_Čukarički | FK Čukarički | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/fk_Čukarički.png |
+| Östers_if | Östers IF | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/Östers_if.png |
+| Újpest_fc | Újpest FC | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/Újpest_fc.png |
 | Ümraniyespor | Ümraniyespor | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/Ümraniyespor.png |
+
+## No longer covered
+
+These clubs have dropped out of every league in this repository. Their files
+stay so that URLs already in use keep resolving.
+
+| File | Direct link |
+|---|---|
+| bor._mgladbach | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/bor._mgladbach.png |

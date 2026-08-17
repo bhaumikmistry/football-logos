@@ -2,5 +2,8 @@
 /*/
 !/logos/
 !/history/
+!/teams/
+!/docs/
+!/scripts/
 !.gitignore
 !README.md
