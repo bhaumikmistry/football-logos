@@ -127,6 +127,7 @@ Direct access to team logos via raw GitHub URLs. Use these links to embed logos 
 | Club brugge kv | club | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/club_brugge_kv.png |
 | Como 1907 | como | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/como_1907.png |
 | Cracovia | cracovia | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cracovia.png |
+| Coventry city | coventry | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/coventry_city.png |
 | Crystal palace | crystal | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/crystal_palace.png |
 | Cs marítimo | cs | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cs_marítimo.png |
 | Cs universitatea craiova | cs | https://raw.githubusercontent.com/bhaumikmistry/football-logos/refs/heads/master/teams/cs_universitatea_craiova.png |
